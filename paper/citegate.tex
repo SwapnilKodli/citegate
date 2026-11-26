@@ -4,6 +4,8 @@
 \usepackage{graphicx}
 \usepackage{url}
 \usepackage{cite}
+% \input is not expandable, so a rule placed after it inside a tabular fails; the primitive is.
+\makeatletter\newcommand{\tablebody}[1]{\@@input #1 }\makeatother
 \input{tables/macros.tex}
 
 \begin{document}
@@ -128,7 +130,7 @@ Judge~A scored \nOutputs{} of the \nGenerated{} openers before its daily quota r
 \cmidrule(lr){2-4}\cmidrule(l){5-5}
 Condition & \shortstack{openers\\flagged (\%)} & \shortstack{claims\\unsupp. (\%)} & \shortstack{line 1\\flagged (\%)} & \shortstack{off-site\\number (\%)} \\
 \midrule
-\input{tables/main.tex}
+\tablebody{tables/main.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -161,7 +163,7 @@ Table~\ref{tab:model} splits the result by generator. All three models show the 
 \cmidrule(lr){2-5}\cmidrule(l){6-9}
 Generator & C0 & C1 & C2 & C3 & C0 & C1 & C2 & C3 \\
 \midrule
-\input{tables/per_model.tex}
+\tablebody{tables/per_model.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -177,7 +179,7 @@ Generator & C0 & C1 & C2 & C3 & C0 & C1 & C2 & C3 \\
 \toprule
 Audit judge & $n$ & $\kappa$ & C0 & C1 & C2 & C3 \\
 \midrule
-\input{tables/audit.tex}
+\tablebody{tables/audit.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -202,7 +204,7 @@ The gate accepted \firstPassPct\% of first drafts. Of the \nRejected{} it sent b
 \toprule
 Condition & Calls & \shortstack{Input\\tokens} & \shortstack{Output\\tokens} & \shortstack{Numbers\\per opener} & \shortstack{Claims\\per opener} \\
 \midrule
-\input{tables/cost.tex}
+\tablebody{tables/cost.tex}
 \bottomrule
 \end{tabular}
 \end{table}
@@ -231,7 +233,7 @@ We repaired the three defects in a second version of the validator: text is norm
 \toprule
 Injected error & $n$ & Code gate & Judge A & Either \\
 \midrule
-\input{tables/perturb.tex}
+\tablebody{tables/perturb.tex}
 \bottomrule
 \end{tabular}
 \end{table}

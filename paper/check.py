@@ -13,7 +13,7 @@ bib = (HERE / "refs.bib").read_text(encoding="utf-8")
 BS = chr(92)
 used = set(re.findall(re.escape(BS) + "([A-Za-z]+)", (s + tables).replace(BS + BS, " ")))
 defined = set(re.findall("newcommand{" + re.escape(BS) + "([A-Za-z]+)}", macros))
-std = set("""documentclass usepackage input begin end title author IEEEauthorblockN IEEEauthorblockA maketitle section
+std = set("""makeatletter makeatother tablebody documentclass usepackage input begin end title author IEEEauthorblockN IEEEauthorblockA maketitle section
 subsection textbf emph cite ref label item caption centering includegraphics textwidth columnwidth toprule midrule
 bottomrule cmidrule multicolumn shortstack setlength tabcolsep texttt bibliographystyle bibliography ifnum else fi
 kappa quad newcommand""".split())
@@ -30,7 +30,7 @@ if keys - cites:
 for env in set(re.findall(r"begin{(\w+\*?)}", s)):
     if s.count("begin{" + env + "}") != s.count("end{" + env + "}"):
         problems.append(f"unbalanced environment {env}")
-for f in re.findall(r"input{([^}]*)}", s) + re.findall(r"includegraphics(?:\[[^\]]*\])?{([^}]*)}", s):
+for f in re.findall(r"(?:input|tablebody){([^}]*)}", s) + re.findall(r"includegraphics(?:\[[^\]]*\])?{([^}]*)}", s):
     if not (HERE / f).exists():
         problems.append(f"missing file {f}")
 labels, refs = set(re.findall(r"label{([^}]*)}", s)), set(re.findall(r"[^e]ref{([^}]*)}", s))
