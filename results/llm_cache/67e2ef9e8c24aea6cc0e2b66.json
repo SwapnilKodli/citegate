@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Tuple offers a 90% off for a year for startups\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S23\", \"S26\"]}]}", "usage": {"in": 1329, "out": 55, "seconds": 0.414}}

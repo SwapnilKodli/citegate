@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "perturb", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Plans start at $65 a month\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S3\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1257, "out": 69, "seconds": 1.291}}

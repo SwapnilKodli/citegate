@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Your pricing tiers are based entirely on pageviews rather than seats or domains\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1434, "out": 43, "seconds": 1.179}}

@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "perturb", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company founders previously built and sold a logistics startup to Kessler Dynamics.\",\n      \"label\": \"UNSUPPORTED\",\n      \"snippet_ids\": []\n    }\n  ]\n}", "usage": {"in": 1253, "out": 64, "seconds": 0.974}}

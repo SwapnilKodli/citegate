@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Your free tier offers up to 500 databases before requiring a paid plan\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S6\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1721, "out": 77, "seconds": 1.953}}

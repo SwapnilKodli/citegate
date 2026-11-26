@@ -6,6 +6,6 @@
 100 / 134
 120 / 134
 original  n= 36 gate=  0 gate_v2=  0 judge=  0
-num_swap  n= 26 gate= 26 gate_v2= 26 judge=  0
-num_fab   n= 36 gate= 36 gate_v2= 36 judge=  0
-ent_fab   n= 36 gate=  0 gate_v2=  0 judge=  0
+num_swap  n= 26 gate= 26 gate_v2= 26 judge= 24
+num_fab   n= 36 gate= 36 gate_v2= 36 judge= 36
+ent_fab   n= 36 gate=  0 gate_v2=  0 judge= 36

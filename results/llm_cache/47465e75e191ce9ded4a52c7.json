@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "perturb", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"The company had a funding round led by Northgate Meridian Capital\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1590, "out": 41, "seconds": 4.16}}

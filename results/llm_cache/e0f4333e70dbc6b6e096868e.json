@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "quota-probe-1340", "text": "{\n  \"ok\": true\n}", "usage": {"in": 16, "out": 9, "seconds": 0.851}}

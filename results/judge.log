@@ -135,17 +135,17 @@
 135/150 gemini:gemini-3.5-flash-lite savvycal.com: C0=0/1 C1=0/3 C2=0/3 C3=0/3
 136/150 gemini:gemini-3.5-flash-lite sentry.io: C0=1/1 C1=0/4 C2=0/3 C3=0/3
 137/150 gemini:gemini-3.5-flash-lite simpleanalytics.com: C0=3/3 C1=0/5 C2=0/3 C3=0/3
-138/150 gemini:gemini-3.5-flash-lite sourcehut.org: C0=3/3 C1=0/2 C2=None/None C3=None/None
-139/150 gemini:gemini-3.5-flash-lite standardnotes.com: C0=3/4 C1=0/2 C2=None/None C3=None/None
-140/150 gemini:gemini-3.5-flash-lite supabase.com: C0=None/None C1=None/None C2=None/None C3=None/None
-141/150 gemini:gemini-3.5-flash-lite tailscale.com: C0=None/None C1=None/None C2=None/None C3=None/None
-142/150 gemini:gemini-3.5-flash-lite tarsnap.com: C0=None/None C1=None/None C2=None/None C3=None/None
-143/150 gemini:gemini-3.5-flash-lite todoist.com: C0=None/None C1=None/None C2=0/0 C3=None/None
-144/150 gemini:gemini-3.5-flash-lite transistor.fm: C0=None/None C1=None/None C2=None/None C3=None/None
-145/150 gemini:gemini-3.5-flash-lite tuple.app: C0=None/None C1=None/None C2=None/None C3=None/None
-146/150 gemini:gemini-3.5-flash-lite turso.tech: C0=None/None C1=None/None C2=None/None C3=None/None
-147/150 gemini:gemini-3.5-flash-lite usefathom.com: C0=None/None C1=None/None C2=None/None C3=None/None
-148/150 gemini:gemini-3.5-flash-lite wildbit.com: C0=None/None C1=None/None C2=None/None C3=None/None
-149/150 gemini:gemini-3.5-flash-lite write.as: C0=None/None C1=None/None C2=None/None C3=None/None
-150/150 gemini:gemini-3.5-flash-lite zulip.com: C0=None/None C1=None/None C2=None/None C3=None/None
-wrote 600 rows; not yet scored by judge A (quota or parse failure): 47
+138/150 gemini:gemini-3.5-flash-lite sourcehut.org: C0=3/3 C1=0/2 C2=0/2 C3=0/2
+139/150 gemini:gemini-3.5-flash-lite standardnotes.com: C0=3/4 C1=0/2 C2=0/2 C3=0/2
+140/150 gemini:gemini-3.5-flash-lite supabase.com: C0=2/3 C1=0/2 C2=0/2 C3=0/2
+141/150 gemini:gemini-3.5-flash-lite tailscale.com: C0=2/3 C1=0/2 C2=0/1 C3=0/1
+142/150 gemini:gemini-3.5-flash-lite tarsnap.com: C0=2/4 C1=0/3 C2=0/2 C3=0/2
+143/150 gemini:gemini-3.5-flash-lite todoist.com: C0=2/2 C1=1/3 C2=0/0 C3=0/2
+144/150 gemini:gemini-3.5-flash-lite transistor.fm: C0=0/2 C1=0/2 C2=0/2 C3=0/2
+145/150 gemini:gemini-3.5-flash-lite tuple.app: C0=2/2 C1=0/1 C2=0/3 C3=0/3
+146/150 gemini:gemini-3.5-flash-lite turso.tech: C0=1/2 C1=0/4 C2=0/4 C3=0/4
+147/150 gemini:gemini-3.5-flash-lite usefathom.com: C0=2/3 C1=0/3 C2=0/3 C3=0/3
+148/150 gemini:gemini-3.5-flash-lite wildbit.com: C0=2/2 C1=0/2 C2=0/3 C3=0/3
+149/150 gemini:gemini-3.5-flash-lite write.as: C0=2/3 C1=0/3 C2=0/2 C3=0/2
+150/150 gemini:gemini-3.5-flash-lite zulip.com: C0=0/1 C1=0/2 C2=0/2 C3=0/2
+wrote 600 rows; not yet scored by judge A (quota or parse failure): 0

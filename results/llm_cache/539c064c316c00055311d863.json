@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": []}", "usage": {"in": 1299, "out": 6, "seconds": 0.351}}

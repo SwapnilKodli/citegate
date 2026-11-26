@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Wildbit has been working remotely since 2000\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S4\"]}]}", "usage": {"in": 1389, "out": 43, "seconds": 0.451}}

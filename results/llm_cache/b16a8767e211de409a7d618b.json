@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "perturb", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company is trusted by 170,743+ businesses worldwide\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S19\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1345, "out": 78, "seconds": 3.918}}

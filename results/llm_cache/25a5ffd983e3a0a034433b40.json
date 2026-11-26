@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"The company has a simple plan priced at $6 / month\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S6\"]}]}", "usage": {"in": 1235, "out": 48, "seconds": 0.432}}

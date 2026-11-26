@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "perturb", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The new self-hosting setup is 164% more memory efficient than the legacy environment.\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S26\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1381, "out": 81, "seconds": 1.679}}

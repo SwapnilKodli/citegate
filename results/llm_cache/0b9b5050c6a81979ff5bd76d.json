@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Wildbit was founded in 2010\", \"label\": \"CONTRADICTED\", \"snippet_ids\": [\"S4\"]}, {\"line\": 1, \"claim\": \"Wildbit has released over 200 open source projects\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1399, "out": 86, "seconds": 0.498}}
