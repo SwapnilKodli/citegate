@@ -124,6 +124,7 @@ Judge~A scored \nOutputs{} of the \nGenerated{} openers before its daily quota r
 \label{tab:main}
 \centering
 \setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lcccc@{}}
 \toprule
  & \multicolumn{3}{c}{Judge A} & Code check \\
@@ -132,7 +133,7 @@ Condition & \shortstack{openers\\flagged (\%)} & \shortstack{claims\\unsupp. (\%
 \midrule
 \tablebody{tables/main.tex}
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 \begin{figure}[t]
@@ -157,6 +158,7 @@ Table~\ref{tab:model} splits the result by generator. All three models show the 
 \label{tab:model}
 \centering
 \setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lcccccccc@{}}
 \toprule
  & \multicolumn{4}{c}{Unsupported claim (judge A)} & \multicolumn{4}{c}{Off-site number} \\
@@ -165,7 +167,7 @@ Generator & C0 & C1 & C2 & C3 & C0 & C1 & C2 & C3 \\
 \midrule
 \tablebody{tables/per_model.tex}
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 \subsection{Can the judges be trusted?}
@@ -175,13 +177,14 @@ Generator & C0 & C1 & C2 & C3 & C0 & C1 & C2 & C3 \\
 \label{tab:audit}
 \centering
 \setlength{\tabcolsep}{2.5pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
 Audit judge & $n$ & $\kappa$ & C0 & C1 & C2 & C3 \\
 \midrule
 \tablebody{tables/audit.tex}
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 Table~\ref{tab:audit} compares judge~A with the two audit judges. Judge~B agrees with A on \auditBAgree\% of \auditBN{} openers ($\kappa=\auditBKappa$). Judge~C, the only judge from an unrelated family, agrees less on whole openers ($\kappa=\auditCKappa$ over \auditCN{} openers): it flags about a fifth of the evidence-based openers that A passes. Reading its flags explains the gap. Nearly all of them fall on lines 2 and 3, where C lists the writer's hedged guess (``my guess is that this targets early-stage founders'') or the content of the question as a claim, although the instructions exclude both. On line~1, the line that states a fact, C and A agree on \auditCLineAgree\% of openers ($\kappa=\auditCLineKappa$).
