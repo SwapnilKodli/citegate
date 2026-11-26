@@ -12,6 +12,7 @@ on:
     paths:
       - "paper/**"
       - "report/*.docx"
+      - "report/ci/**"
       - ".github/workflows/paper.yml"
 
 permissions:
@@ -38,10 +39,11 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq libreoffice-writer fonts-liberation > /dev/null
+          mkdir -p ~/.config/fontconfig && cp report/ci/fonts.conf ~/.config/fontconfig/fonts.conf && fc-cache -f
           soffice --headless --convert-to pdf --outdir build report/CiteGate_Front_Pages.docx
           sudo cat paper/citegate.pdf > build/paper.pdf
           pip install -q pypdf
-          python3 -c "from pypdf import PdfWriter; w=PdfWriter(); w.append('build/CiteGate_Front_Pages.pdf'); w.append('build/paper.pdf'); w.write('build/CiteGate_Report.pdf'); print(len(w.pages), 'pages')"
+          python3 report/ci/merge.py build/CiteGate_Front_Pages.pdf build/paper.pdf build/CiteGate_Report.pdf
       - uses: actions/upload-artifact@v4
         with:
           name: report-pdf
