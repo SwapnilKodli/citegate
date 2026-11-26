@@ -37,12 +37,11 @@ jobs:
       - name: Convert front pages and merge the report
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq libreoffice-writer fonts-liberation qpdf > /dev/null
+          sudo apt-get install -y -qq libreoffice-writer fonts-liberation > /dev/null
           soffice --headless --convert-to pdf --outdir build report/CiteGate_Front_Pages.docx
-          sudo cp paper/citegate.pdf build/paper.pdf && sudo chmod a+r build/paper.pdf
-          qpdf --empty --pages build/CiteGate_Front_Pages.pdf 1-z build/paper.pdf 1-z -- build/CiteGate_Report.pdf
-          qpdf --show-npages build/CiteGate_Front_Pages.pdf
-          qpdf --show-npages build/CiteGate_Report.pdf
+          sudo cat paper/citegate.pdf > build/paper.pdf
+          pip install -q pypdf
+          python3 -c "from pypdf import PdfWriter; w=PdfWriter(); w.append('build/CiteGate_Front_Pages.pdf'); w.append('build/paper.pdf'); w.write('build/CiteGate_Report.pdf'); print(len(w.pages), 'pages')"
       - uses: actions/upload-artifact@v4
         with:
           name: report-pdf
