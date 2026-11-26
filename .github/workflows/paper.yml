@@ -11,6 +11,7 @@ on:
   push:
     paths:
       - "paper/**"
+      - "report/*.docx"
       - ".github/workflows/paper.yml"
 
 permissions:
@@ -31,3 +32,19 @@ jobs:
         with:
           name: paper-pdf
           path: paper/citegate.pdf
+      # Front pages (Word) + paper -> one report PDF. No Word or LibreOffice
+      # on the development machine, so the conversion happens here.
+      - name: Convert front pages and merge the report
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libreoffice-writer fonts-liberation qpdf > /dev/null
+          soffice --headless --convert-to pdf --outdir build report/CiteGate_Front_Pages.docx
+          qpdf --empty --pages build/CiteGate_Front_Pages.pdf paper/citegate.pdf -- build/CiteGate_Report.pdf
+          qpdf --show-npages build/CiteGate_Front_Pages.pdf
+          qpdf --show-npages build/CiteGate_Report.pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: report-pdf
+          path: |
+            build/CiteGate_Report.pdf
+            build/CiteGate_Front_Pages.pdf
