@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "smoke2", "text": "{\"claims\": []}", "usage": {"in": 1532, "out": 11, "seconds": 0.62}}

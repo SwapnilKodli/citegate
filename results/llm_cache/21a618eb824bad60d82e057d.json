@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The Starter plan has a limit of 40,000 downloads per month\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S24\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1582, "out": 77, "seconds": 6.356}}

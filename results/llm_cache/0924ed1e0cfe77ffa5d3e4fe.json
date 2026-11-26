@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Up to 50 tagged resources to start\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S12\"]}, {\"line\": 3, \"claim\": \"Teams reach the 50-resource threshold\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S12\"]}]}", "usage": {"in": 1393, "out": 78, "seconds": 4.754}}

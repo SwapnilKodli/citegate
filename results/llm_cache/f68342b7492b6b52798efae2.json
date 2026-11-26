@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Freshworks offers a free tier\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}, {\"line\": 1, \"claim\": \"The free tier supports up to 10 agents\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1306, "out": 69, "seconds": 0.437}}

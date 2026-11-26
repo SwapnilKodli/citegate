@@ -1,0 +1,163 @@
+{
+ "domain": "ghost.org",
+ "url": "https://ghost.org/",
+ "pages_read": [
+  "https://ghost.org/",
+  "https://ghost.org/about/",
+  "https://ghost.org/pricing/"
+ ],
+ "chars": 3114,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Ghost: The best open source blog & newsletter platform",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S2",
+   "text": "About Ghost - The Open Source Publishing Platform",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S3",
+   "text": "Ghost(Pro) - Official managed hosting for Ghost",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S4",
+   "text": "Ghost - The Professional Publishing Platform",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S5",
+   "text": "Find out more about the non-profit organisation behind Ghost – building open source technology for the future of journalism & publishing.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S6",
+   "text": "The best Ghost managed hosting from the creators of the open source publishing platform. Spend less time on your server, more time on your site.",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S7",
+   "text": "Beautiful, modern publishing with email newsletters and paid subscriptions built-in. Used by Platformer, 404Media, Lever News, Tangle, The Browser, and thousands more.",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S8",
+   "text": "We're a non-profit organisation building open source technology for modern publishing.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S9",
+   "text": "Launch your creative business",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S10",
+   "text": "YouTubers, bloggers, podcasters, musicians & artists",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S11",
+   "text": "Ghost was founded in April 2013 by John O'Nolan & Hannah Wolfe , with a mission to create the best open source tools for independent journalists and writers across the world, and have a real impact on the future of online media.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S12",
+   "text": "No payment fees — upgrade, downgrade, or cancel anytime.",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S13",
+   "text": "Writers, journalists, local news and new media outlets",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S14",
+   "text": "Today Ghost powers an incredible range of websites; from personal bloggers to large teams of writers and editors at some of the largest organisations in the world. We've built a sustainable business around a free core application, funded by a premium managed-service to run it on.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S15",
+   "text": "Based on an audience up to",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S16",
+   "text": "Modern brands & companies with ambitious content marketing",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S17",
+   "text": "Behind the scenes, we're just a group of weird, fun-loving humans who enjoy experimenting with new technology. We believe in creating as much freedom in the world as we can, and everything we do is based on that core principle.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S18",
+   "text": "All Ghost(Pro) sites come with a free ghost.io subdomain by default, and also support the use of any custom domain name via a CNAME DNS record.",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S19",
+   "text": "Source code, documentation, guides and tutorials",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S20",
+   "text": "We set Ghost up as non-profit foundation so that it would always be true to its users, rather than shareholders or investors. Our legal constitution ensures that the company can never be bought or sold, and one hundred percent of our revenue is reinvested into the product and the community.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S21",
+   "text": "All Ghost(Pro) sites include a one-year free domain registration using the .link TLD. Domains registered through this promotion renew at standard rates after the first year.",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S22",
+   "text": "Professional themes, custom integrations and qualified experts",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S23",
+   "text": "As a public organisation we also believe in being transparent and accountable for everything we do, so we publish our live financial data for all to see.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S24",
+   "text": "Feature comparison Feature Starter plan Publisher plan Business plan Staff users",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S25",
+   "text": "A huge library of guides, stories, interviews and tips for success",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S26",
+   "text": "All of our company metrics are public.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S27",
+   "text": "Staff users are people who can log into Ghost Admin and publish posts, which includes Author , Editor , Administrator and Owner roles.",
+   "url": "https://ghost.org/pricing/"
+  },
+  {
+   "id": "S28",
+   "text": "Hundreds of beautifully designed publication templates",
+   "url": "https://ghost.org/"
+  },
+  {
+   "id": "S29",
+   "text": "Yes, this is a live feed of our real data.",
+   "url": "https://ghost.org/about/"
+  },
+  {
+   "id": "S30",
+   "text": "Contributors and Suspended users are always free, they won't count towards your plan limits.",
+   "url": "https://ghost.org/pricing/"
+  }
+ ]
+}

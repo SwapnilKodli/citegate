@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Paddle charges a 30% fee on all transactions\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S24\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1376, "out": 73, "seconds": 1.502}}

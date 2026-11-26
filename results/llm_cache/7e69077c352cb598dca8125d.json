@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Todoist is trusted by 30 million people and teams\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S7\",\n        \"S30\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1376, "out": 80, "seconds": 1.435}}

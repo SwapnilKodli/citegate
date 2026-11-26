@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Healthchecks.io lets you monitor up to 20 cron jobs for free\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S4\",\n        \"S6\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1450, "out": 81, "seconds": 49.479}}

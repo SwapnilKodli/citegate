@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Zulip\u2019s open-source core is licensed under GPLv3\",\n      \"label\": \"UNSUPPORTED\",\n      \"snippet_ids\": []\n    }\n  ]\n}", "usage": {"in": 1502, "out": 66, "seconds": 1.014}}

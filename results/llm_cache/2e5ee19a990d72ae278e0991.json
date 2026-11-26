@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"GoatCounter adds just ~3.5KB of extra data to your site\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S7\"]}]}", "usage": {"in": 1260, "out": 52, "seconds": 21.47}}

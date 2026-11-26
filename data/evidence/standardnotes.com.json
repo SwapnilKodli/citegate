@@ -1,0 +1,162 @@
+{
+ "domain": "standardnotes.com",
+ "url": "https://standardnotes.com/",
+ "pages_read": [
+  "https://standardnotes.com/",
+  "https://standardnotes.com/blog"
+ ],
+ "chars": 2534,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Standard Notes | End-To-End Encrypted Notes App",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Decrypted | Standard Notes",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S3",
+   "text": "Standard Notes helps you gain control in a world that often feels out of control. Protect your life's work with end-to-end encryption, advanced security measures, and unmatched privacy controls.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S4",
+   "text": "The official blog of Standard Notes, bringing you the latest news, updates, and behind-the-scenes insights.",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S5",
+   "text": "Save 50% in our Black Friday sale.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S6",
+   "text": "Standard Notes: Now available in seven new languages",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S7",
+   "text": "Get our best price of the year with 50% off annual plans.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Language Preferences are now available on Standard Notes. Start using the app in seven new languages, with more to added over time.",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S9",
+   "text": "Free your mind.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S10",
+   "text": "Announcing smarter search, tags, and more",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S11",
+   "text": "Standard Notes is a free, secure note-taking app with powerful end-to-end encryption , unparalleled privacy features, and seamless cross-platform syncing on unlimited devices.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S12",
+   "text": "Find what you need faster in Standard Notes. Start using our redesigned search panel, smarter filters, smart view improvements, and in-note search for plain notes.",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S13",
+   "text": "A steel vault for your mind.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S14",
+   "text": "2025 update: What’s new and what's next",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S15",
+   "text": "Standard Notes is a secure digital notes app that protects your notes and files with audited, industry-leading end-to-end encryption . Only you have access to the keys required to decrypt your data.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S16",
+   "text": "Standard Notes continues to evolve with Proton’s support. See what improved in 2025 and what’s coming in 2026.",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S17",
+   "text": "Write and store all your notes and files in one secure place and seamlessly access them across all your devices.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S18",
+   "text": "Standard Notes and Proton’s journey so far",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S19",
+   "text": "Bank account and credit card numbers",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Standard Notes and Proton are joining forces",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S21",
+   "text": "Note-taking services like Evernote, Google Keep, Notion, and Simplenote cannot prevent employers and governments from reading your data.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S22",
+   "text": "Nowhere to hide",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S23",
+   "text": "Standard Notes features advanced security and privacy controls that protect your data against hacks, data breaches, government access, and even employer access.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S24",
+   "text": "Spying at scale is no longer computationally infeasible or prohibitively expensive.",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S25",
+   "text": "Read how we protect your data",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Introducing our new self-hosting setup with 70% more memory efficiency",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S27",
+   "text": "Your notes and files, always.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S28",
+   "text": "We're pleased to announce the release of our new self-hosting environment for Standard Notes which consumes significantly less resources than our now legacy setup.",
+   "url": "https://standardnotes.com/blog"
+  },
+  {
+   "id": "S29",
+   "text": "Never worry about losing your data again. You'll always have an offline copy of your data, so you can access your notes and files even without an internet connection.",
+   "url": "https://standardnotes.com/"
+  },
+  {
+   "id": "S30",
+   "text": "Making self-hosting easy for all",
+   "url": "https://standardnotes.com/blog"
+  }
+ ]
+}

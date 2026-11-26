@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Netlify\\u2019s free tier caps bandwidth at 100 GB per month\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1286, "out": 50, "seconds": 6.297}}

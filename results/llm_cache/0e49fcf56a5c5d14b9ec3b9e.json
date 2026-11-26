@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"80% of Todoist's premium subscribers choose the annual billing option\",\n      \"label\": \"UNSUPPORTED\",\n      \"snippet_ids\": []\n    }\n  ]\n}", "usage": {"in": 1551, "out": 66, "seconds": 2.412}}

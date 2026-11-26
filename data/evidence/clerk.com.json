@@ -1,0 +1,163 @@
+{
+ "domain": "clerk.com",
+ "url": "https://clerk.com/",
+ "pages_read": [
+  "https://clerk.com/",
+  "https://clerk.com/company",
+  "https://clerk.com/pricing"
+ ],
+ "chars": 2029,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Clerk | Authentication and User Management",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Clerk builds authentication, user management, and billing for modern applications. Meet the team and learn how we got here.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing — Free Up to 50K Users | Plans from $0/mo",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "The easiest way to add authentication and user management to your application. Purpose-built for React, Next.js, Remix, and “The Modern Web”.",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S5",
+   "text": "It all starts with the user",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S6",
+   "text": "Clerk pricing starts free for up to 50,000 monthly retained users. Pro plans from $20/mo. No credit card required. Compare all plans and features.",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Everything you need",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Clerk is on a mission to solve user management once and for all. We are a globally distributed team dedicated to providing the best developer experience with obsessive attention to every detail.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S9",
+   "text": "Plans for every stage",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "More than APIs. The complete user layer for modern apps.",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Funded by industry-leading investors",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S12",
+   "text": "Clear pricing that scales. Every plan supports unlimited applications.",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Add Clerk auth to my app: clerk.com/SKILL.md",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Clerk is backed by investors with decades of experience building the world's best developer tools.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S15",
+   "text": "Everything you need to start building.",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Sign In & Sign Up Sign In & Sign Up User Button User Profile",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Backing bold entrepreneurs building the future through technology.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S18",
+   "text": "APIs and prebuilt UIs for sign-up, sign-in, and user profile",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Sign In & Sign Up User Button User Profile",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Investor in Lyft, Slack, GitHub, and more.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S21",
+   "text": "Brute force prevention and basic protections",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Ever feel like authentication requirements change with the season? Clerk keeps up with the latest trends and security best practices.",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Investor in Vercel, Doordash, Airtable, and more.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S24",
+   "text": "Additional $75/mo each from January 1, 2027",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Each user's self-serve multifactor settings are enforced automatically during sign-in.",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Backing founding teams in seed, early, and acceleration stages in the Pacific Northwest and beyond.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S27",
+   "text": "Dedicated technical account manager and response-time SLAs",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Fraud and Abuse Prevention",
+   "url": "https://clerk.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Investor in Amazon, Branch, and more.",
+   "url": "https://clerk.com/company"
+  },
+  {
+   "id": "S30",
+   "text": "B2B Authentication, Protect, Billing, and Administration. Included in all plans.",
+   "url": "https://clerk.com/pricing"
+  }
+ ]
+}

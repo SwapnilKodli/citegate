@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"GoatCounter adds 3.5KB of extra data to each page\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S7\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1296, "out": 74, "seconds": 1.022}}

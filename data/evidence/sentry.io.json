@@ -1,0 +1,163 @@
+{
+ "domain": "sentry.io",
+ "url": "https://sentry.io/",
+ "pages_read": [
+  "https://sentry.io/welcome/",
+  "https://sentry.io/about/",
+  "https://sentry.io/pricing/"
+ ],
+ "chars": 2179,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Application Performance Monitoring & Error Tracking Software | Sentry",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S2",
+   "text": "About Sentry | Sentry",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing: Free Developer Plan, Pay as You Grow | Sentry",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S4",
+   "text": "Application performance monitoring for developers & software teams to see errors clearer, solve issues faster & continue learning continuously. Get started at sentry.io.",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S5",
+   "text": "Bugs aren't great. But your code can be. And if it isn't, we'll make sure you never hear the end of it.",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S6",
+   "text": "Event-based pricing across errors, traces, replays, and logs. Start free on the Developer plan forever, or try Business for 14 days with no credit card",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S7",
+   "text": "Sign In Get Demo Get Started",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S8",
+   "text": "Working Code, Happy Customers",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S9",
+   "text": "Pricing plans for dev teams of all sizes",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S10",
+   "text": "Hang out with us",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S11",
+   "text": "We're so much more than error monitoring software. We're also performance monitoring software. Our platform helps every developer diagnose, fix, and optimize the performance of their code. With Sentry, developers around the world save time, energy, and probably a few therapy sessions.",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S12",
+   "text": "For solo devs working on small projects",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S13",
+   "text": "Automated Debugging Hub",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S14",
+   "text": "Sentry supports more than 100 coding languages, which means it probably supports yours. We also integrate with a whole bunch of useful tools (and a few necessary evils), including but definitely not limited to GitHub, Slack, and Jira.",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S15",
+   "text": "Everything to monitor your application as it scales",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S16",
+   "text": "Guides, recipes, and videos on how Sentry gives your agents the context to find root causes and fix bugs.",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S17",
+   "text": "Numbers That Make Us Look Good",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S18",
+   "text": "When billed annually with default pre-paid data",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S19",
+   "text": "Sentry MCP: fix production issues right from your LLM ➔",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S20",
+   "text": "Loved by millions of developers and 200K organizations across 146 countries spanning 6 continents with 190B+ events processed daily",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S21",
+   "text": "Seer: AI debugging agent (subscription required)",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S22",
+   "text": "Code breaks, fix it faster",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S23",
+   "text": "(We're still waiting on our first customer in Antarctica)",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S24",
+   "text": "Additional events ( See pricing )",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S25",
+   "text": "Application monitoring software considered \"not bad\" by millions of developers.",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S26",
+   "text": "and $217M raised in 6 rounds of funding",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S27",
+   "text": "For teams that need more powerful debugging",
+   "url": "https://sentry.io/pricing/"
+  },
+  {
+   "id": "S28",
+   "text": "Developer first. Always.",
+   "url": "https://sentry.io/welcome/"
+  },
+  {
+   "id": "S29",
+   "text": "(That's enough to build the Golden Gate Bridge six times, if we could take that money and time travel back to 1933)",
+   "url": "https://sentry.io/about/"
+  },
+  {
+   "id": "S30",
+   "text": "SAML + SCIM support ( See pricing )",
+   "url": "https://sentry.io/pricing/"
+  }
+ ]
+}

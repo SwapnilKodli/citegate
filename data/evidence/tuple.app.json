@@ -1,0 +1,163 @@
+{
+ "domain": "tuple.app",
+ "url": "https://tuple.app/",
+ "pages_read": [
+  "https://tuple.app/",
+  "https://tuple.app/pricing",
+  "https://tuple.app/changelog"
+ ],
+ "chars": 2133,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Tuple: Screen sharing for people who build software",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S2",
+   "text": "Pricing · Tuple",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S3",
+   "text": "Changelog · Tuple",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S4",
+   "text": "Screen sharing for people who build software. Because better discussion leads to faster production. On macOS and Windows.",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S5",
+   "text": "Built from the ground up to deliver razor sharp screen sharing, crisp audio, and seamless remote control. Because programmers deserve better than a generic screen sharing tool.",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S6",
+   "text": "See what's new in each release of Tuple.",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S7",
+   "text": "Start Tuple calls right from Slack",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S8",
+   "text": "Tuple pays for itself in happier, more productive engineers",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S9",
+   "text": "What's new in Tuple",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S10",
+   "text": "Add a Tuple call link to your calendar events",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S11",
+   "text": "Get started with a 14-day free trial .",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S12",
+   "text": "The latest updates and improvements for macOS, Windows, and Linux.",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S13",
+   "text": "Same as above, but for Apple Calendar",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S14",
+   "text": "Pair with external collaborators for free",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S15",
+   "text": "You or your agent can send feedback to the Tuple team from the command line with tuple feedback .",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S16",
+   "text": "Run your own code in response to Tuple events",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S17",
+   "text": "To pair with Tuple, only one of the users in the session must be a paid user. Guests can join from their browser, no install needed. Learn more",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S18",
+   "text": "The share screen menu shows an icon next to each option.",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S19",
+   "text": "Screen sharing for",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S20",
+   "text": "No love, no pay. If you're unhappy with Tuple at any point, we'll refund your most recent monthly payment.",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S21",
+   "text": "Tuple uses less CPU during calls while Capture is on or someone is speaking.",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S22",
+   "text": "Because better discussion leads to faster production .",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S23",
+   "text": "90% off for a year for startups",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S24",
+   "text": "Contacts no longer get stuck on a loading spinner instead of showing their status after Tuple launches or reconnects.",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S25",
+   "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 const fetchUsersInPaidTeams = async (): Promise < User []> => {",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S26",
+   "text": "If your company is less than two years old and has fewer than 50 employees, we'll add a one-year 90% discount to your subscription.",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S27",
+   "text": "When Play sound reactions is off in Settings > Audio , Tuple no longer plays sound reactions after it launches.",
+   "url": "https://tuple.app/changelog"
+  },
+  {
+   "id": "S28",
+   "text": "const response = await fetch ( ` ${API_BASE_URL} / v1/users ` )",
+   "url": "https://tuple.app/"
+  },
+  {
+   "id": "S29",
+   "text": "Tuple is free for OSS",
+   "url": "https://tuple.app/pricing"
+  },
+  {
+   "id": "S30",
+   "text": "If your microphone is muted or your webcam is stopped while your Mac is locked, for example by the tuple CLI or another participant, Tuple no longer turns it back on when you unlock.",
+   "url": "https://tuple.app/changelog"
+  }
+ ]
+}

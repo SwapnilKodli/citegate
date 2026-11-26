@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "smoke2", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"The business tier requires a five-user minimum\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}, {\"line\": 1, \"claim\": \"Teams can access shared vault features\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1246, "out": 67, "seconds": 1.017}}

@@ -1,0 +1,163 @@
+{
+ "domain": "supabase.com",
+ "url": "https://supabase.com/",
+ "pages_read": [
+  "https://supabase.com/",
+  "https://supabase.com/company",
+  "https://supabase.com/pricing"
+ ],
+ "chars": 2023,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Supabase | The Postgres Development Platform",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S2",
+   "text": "One of the world's fastest-growing open source communities | Supabase",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing & Fees | Supabase",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Supabase is the community that builds the infrastructure for your applications. Build using Supabase for any size project—from a new startup to even large growing companies",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S6",
+   "text": "Explore Supabase fees and pricing information. Find our competitive pricing Plans, with no hidden pricing. We have a generous Free Plan for those getting started, and Pay As You Go for those scaling up. Projects on paid plans aren't paused for inactivity.",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "User Management out of the box",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Join one of the world's fastest growing open source communities.",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S9",
+   "text": "Start building for free, collaborate with your team, then scale to millions of users",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Deploy code globally on the edge",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S11",
+   "text": "With developer signups from the world's leading brands.",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S12",
+   "text": "Perfect for passion projects & simple websites.",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Durable Message Queues with guaranteed delivery",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S14",
+   "text": "We've raised $1 billion in funding, backed by some of the world's leading investors.",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S15",
+   "text": "Free projects are paused after 1 week of inactivity. Limit of 2 active projects.",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Features Explore everything you can do with Supabase.",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Supabase raises $80M Series B for its open source Firebase alternative",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S18",
+   "text": "Shared CPU • 500 MB RAM",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Build in a weekend Scale to millions",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Supabase Announces $80 Million Series B Led by Felicis",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S21",
+   "text": "For production applications with the power to scale.",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Elixir at Supabase with Paul Copplestone",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S24",
+   "text": "Additional from $10/mo. See how pricing scales",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Start your project Request a demo",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Open-source is winning over developers and investors",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S27",
+   "text": "Everything in the Free Plan, plus:",
+   "url": "https://supabase.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Every project is a full Postgres database , the world's most trusted relational database.",
+   "url": "https://supabase.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Supabase is all in on Postgres",
+   "url": "https://supabase.com/company"
+  },
+  {
+   "id": "S30",
+   "text": "8 GB disk size per project",
+   "url": "https://supabase.com/pricing"
+  }
+ ]
+}

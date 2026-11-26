@@ -1,0 +1,162 @@
+{
+ "domain": "duckduckgo.com",
+ "url": "https://duckduckgo.com/",
+ "pages_read": [
+  "https://duckduckgo.com/",
+  "https://duckduckgo.com/about"
+ ],
+ "chars": 2976,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+   "url": "https://duckduckgo.com/"
+  },
+  {
+   "id": "S2",
+   "text": "We're setting the new standard of trust online, empowering people to take control of their personal information.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S3",
+   "text": "The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.",
+   "url": "https://duckduckgo.com/"
+  },
+  {
+   "id": "S4",
+   "text": "We're the independent, free browser that actively protects your personal information. Search, browse, and use AI privately, keeping your information to yourself and away from hackers, scammers, and privacy-invasive companies. Unlike others, all our AI features are optional.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S5",
+   "text": "More from DuckDuckGo",
+   "url": "https://duckduckgo.com/"
+  },
+  {
+   "id": "S6",
+   "text": "Trusted for Over a Decade",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S7",
+   "text": "Join the millions of people that choose DuckDuckGo over Chrome and other browsers.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S8",
+   "text": "Take control of your personal information.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S9",
+   "text": "The DuckDuckGo browser is designed for data protection, not data collection. Our browsing protections help stop your data from being collected and our built-in search engine never tracks your searches. Plus, it blocks cookie pop-ups and invasive ads, including on videos. Available on Mac , Windows ,",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S10",
+   "text": "Our Story of Protection",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S11",
+   "text": "Since 2008, we’ve expanded what we do to protect you no matter where you go on the Internet. Check out our story.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S12",
+   "text": "DuckDuckGo began as an idea for a better search engine experience. We hatched out of a few servers in a dusty basement.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S13",
+   "text": "Within the year, DuckDuckGo was announced to the Hacker News and reddit communities. We made it out with only minor troll scars.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S14",
+   "text": "We decided to make a bold move and not track your search history. Tracking is creepy.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S15",
+   "text": "We told the world “Google tracks you. We don’t.” with a billboard in their backyard. Hello, World!",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S16",
+   "text": "Launched Charitable Donations Program",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S17",
+   "text": "We rely on a lot of great projects to keep our wings flapping. So we started giving back to support new and innovative tech projects, strengthening our commitment to raising the standard of trust online.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S18",
+   "text": "Team Member #1",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S19",
+   "text": "For years, our founder Gabriel was the only full-timer. Caine Tighe changed all that, coming on board as our first official team member.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S20",
+   "text": "We finally moved out of Gabriel’s basement into our fortress in Paoli, PA. It really looks like a castle!",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S21",
+   "text": "Our first major visual overhaul introduced a new design that made you not want to close your browser the second you saw our results page.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S22",
+   "text": "1 Billion Searches!",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S23",
+   "text": "We reached the incredible milestone of 1 billion anonymous searches.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S24",
+   "text": "Team Member #10",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S25",
+   "text": "The big guys have thousands more team members than us, and so everyone at DuckDuckGo is an essential member of the team. Welcome to our 10th team member!",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S26",
+   "text": "DuckDuckGo launches a redesigned search engine with a refined look and a focus on smarter answers. And, of course, we still don’t track you.",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S27",
+   "text": "Apple begins including DuckDuckGo in Safari, with the launch of iOS 8 and OS X Yosemite. Wow, cool!",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S28",
+   "text": "Mozilla adds DuckDuckGo as a built-in search option to Firefox. Thank you! Do you think we’ll ever get into Chrome?",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S29",
+   "text": "10 Billion Searches!",
+   "url": "https://duckduckgo.com/about"
+  },
+  {
+   "id": "S30",
+   "text": "We concluded 2016 with over four billion anonymous searches served, surpassing a cumulative count of ten billion!",
+   "url": "https://duckduckgo.com/about"
+  }
+ ]
+}

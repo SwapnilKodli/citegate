@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"The company raised a $445M Series D round of financing\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S6\", \"S8\"]}]}", "usage": {"in": 1363, "out": 49, "seconds": 0.341}}

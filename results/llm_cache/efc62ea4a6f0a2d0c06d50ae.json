@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Mullvad VPN AB and its parent company Amagicom AB are 100% owned by founders Fredrik Str\u00f6mberg and Daniel Berntsson.\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S5\"]}]}", "usage": {"in": 1573, "out": 68, "seconds": 0.589}}

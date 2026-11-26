@@ -1,0 +1,121 @@
+{
+ "domain": "goatcounter.com",
+ "url": "https://goatcounter.com/",
+ "pages_read": [
+  "https://www.goatcounter.com/"
+ ],
+ "chars": 2362,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "GoatCounter – open source web analytics",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Easy web analytics. No tracking of personal data.",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S3",
+   "text": "GoatCounter is an open source web analytics platform available as a free donation-supported hosted service or self-hosted app. It aims to offer easy to use and meaningful privacy-friendly web analytics as an alternative to Google Analytics or Matomo.",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S4",
+   "text": "Already have an account? Sign in at yourcode .goatcounter.com. Forgot?",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S5",
+   "text": "The “text view”, and filtering of paths",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S6",
+   "text": "Privacy-aware ; doesn’t track users with unique identifiers and doesn't need a GDPR notice. Fine-grained control over which data is collected . Also see the privacy policy and GDPR consent notices .",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S7",
+   "text": "Lightweight and fast ; adds just ~3.5KB of extra data to your site. Also has JavaScript-free \"tracking pixel\" option, or you can use it from your application's middleware or import from logfiles .",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Identify unique visits without cookies or persistently storing any personal data ( details ).",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S9",
+   "text": "Keeps useful statistics such as browser information, location , and screen size . Keep track of referring sites and campaigns .",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S10",
+   "text": "Easy ; if you've been confused by the myriad of options and flexibility of Google Analytics and Matomo that you don't need then GoatCounter will be a breath of fresh air.",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Accessibility is a high-priority feature, and the interface works well with assistive technology such as screen readers.",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S12",
+   "text": "100% committed to open source ; you can see exactly what the code does and make improvements, or self-host it for any purpose. See the GitHub page .",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S13",
+   "text": "Own your data ; you can always export all data and cancel at any time .",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Integrate on your site with just a single script tag :",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S15",
+   "text": "The JavaScript integration is a good option for most, but you can also use a no-JavaScript image-based tracker , integrate in your backend middleware , or parse log files .",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S16",
+   "text": "Some documents about GoatCounter that don’t fit the documentation page :",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Why GoatCounter ignores Do Not Track",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S18",
+   "text": "GoatCounter.com is currently offered for free for reasonable public usage. Running your personal website or small-to-medium business on it is fine, but sending millions of pageviews/day isn’t.",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S19",
+   "text": "You can self-host GoatCounter easily if you want to use it for more serious purposes.",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Donations are accepted via Github Sponsors to cover server costs.",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S21",
+   "text": "Home | Contact | Documentation | Contribute",
+   "url": "https://www.goatcounter.com/"
+  },
+  {
+   "id": "S22",
+   "text": "Source code | NLnet NGI0 | GitHub sponsors | Product Hunt | AlternativeTo",
+   "url": "https://www.goatcounter.com/"
+  }
+ ]
+}

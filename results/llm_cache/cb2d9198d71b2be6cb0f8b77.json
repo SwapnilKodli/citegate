@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"All Ghost(Pro) sites include a one-year free domain registration using the .link TLD.\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S21\"]}]}", "usage": {"in": 1443, "out": 51, "seconds": 0.393}}

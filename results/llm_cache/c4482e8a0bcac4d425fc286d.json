@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Chargebee powers billing, pricing, and revenue operations for thousands of businesses\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S4\"]}]}", "usage": {"in": 1782, "out": 45, "seconds": 1.475}}

@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company's rack architecture requires over thirty custom ASICs\",\n      \"label\": \"UNSUPPORTED\",\n      \"snippet_ids\": []\n    }\n  ]\n}", "usage": {"in": 1418, "out": 63, "seconds": 7.983}}

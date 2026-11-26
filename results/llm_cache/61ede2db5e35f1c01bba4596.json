@@ -1,0 +1,1 @@
+{"model": "groq:openai/gpt-oss-20b", "tag": "C1", "text": "{\"company\":\"Bitwarden\",\"lines\":[{\"text\":\"A shared vault for six users.\"},{\"text\":\"My guess is that limits shared vault capacity, so teams may need multiple vaults to scale.\"},{\"text\":\"Do you plan to increase shared vault capacity soon?\"}]}", "usage": {"in": 1187, "out": 127, "seconds": 0.369}}

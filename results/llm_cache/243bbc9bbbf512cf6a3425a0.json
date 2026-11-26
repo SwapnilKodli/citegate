@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Your platform lets users host unlimited shows on a single account\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S10\",\n        \"S25\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1590, "out": 78, "seconds": 6.047}}

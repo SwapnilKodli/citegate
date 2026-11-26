@@ -1,0 +1,163 @@
+{
+ "domain": "turso.tech",
+ "url": "https://turso.tech/",
+ "pages_read": [
+  "https://turso.tech/",
+  "https://turso.tech/about",
+  "https://turso.tech/pricing"
+ ],
+ "chars": 4072,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Turso - Millions of Databases. One Architecture.",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S2",
+   "text": "Get to know the Values & Founders of Turso.",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S3",
+   "text": "Turso Database Pricing",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Turso is the SQLite-based database architecture for millions of databases. Spin up a database for every user, agent, and tenant, with embedded replication, per-database encryption, and economics that scale with you.",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S5",
+   "text": "What is Turso?",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S6",
+   "text": "Turso pricing: free tier with 100 databases and 5GB storage. Developer plans from $4.99/mo with unlimited databases. Compare all plans.",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Turso is joining Supabase to give every agent its own database Read the news →",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S8",
+   "text": "Iku-Turso is a mythological Finnish sea creature that is an elemental force of nature. When we created Turso this seemed the ideal \"spirit animal\" for what we were building, and we named our mascot Iku.",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S9",
+   "text": "Generous pricing for every stage .",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Millions of Databases.",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S11",
+   "text": "We are explorers. We thrive on delivering trailblazing products that make developers lives easier and actually work. We are constantly listening for feedback from our users about how we can improve on how things have always been done.",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S12",
+   "text": "Start free, no credit card required. The same architecture carries you from your first prototype to your ten-millionth customer. When a database is as lightweight as a file, creating one costs almost nothing.",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Built on SQLite. Fast and lightweight to multiply and run anywhere. Spin a database for every user, agent, and tenant.",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S14",
+   "text": "While technically San Francisco based, we are a truly globally distributed remote work company based on four different continents. We have twelve countries and nine time zones represented and we all collaborate remotely together.",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S15",
+   "text": "Extra storage, reads, writes, and syncs beyond your plan are billed automatically once enabled, at per-unit rates that drop as you scale up.",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "// Spin up a database for every user import { createClient } from '@tursodatabase/api' ; const turso = createClient ({ org : process.env.TURSO_ORG, token : process.env. TURSO_PLATFORM_TOKEN , }); const db = await turso.databases. create ({ name : `user-${userId}` , group : 'production' , }); // That",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S17",
+   "text": "We are the opposite of hierarchical. We thrive on sharing ideas while not being dogmatic about them, and everyone has a seat at the table. But our users always sit at the head of the table, and their needs are our ultimate organising principle.",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S18",
+   "text": "How usage works",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Trusted by teams building the next generation of software",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S20",
+   "text": "Glauber started his career working with the Linux Kernel (where he met Pekka).",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S21",
+   "text": "Plans include storage, rows read, rows written, and sync allowances, with predictable per-unit overage rates above the included amounts. Idle databases cost only storage, so a large fleet of mostly-idle databases stays cheap. Point-in-time restore and database branching do not add usage cost.",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "The database wasn't built for a world",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S23",
+   "text": "Through companies like IBM and Red Hat, he worked with Virtualization technology, storage and containers. He then spent almost a decade at ScyllaDB, serving as VP of Field Engineering and designing core features of the database. Right before Turso, Glauber worked as a Staff Engineer at Datadog, wher",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S24",
+   "text": "Start for free now Talk to sales →",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "where every agent wants its own.",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S26",
+   "text": "Pekka was an early employee at ScyllaDB, a company initially working on an operating system OSv before pivoting to Apache Cassandra compatible distributed database product.",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S27",
+   "text": "If you are on a paid plan, you will be billed on the first day of each month.",
+   "url": "https://turso.tech/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "For decades, the default has been one big database per application. One large store, shared by everything, scaled within a single instance. That model is running out of room. AI agents need isolated workspaces. Consumer apps need per-user privacy. Multi-tenant platforms need hard customer boundaries",
+   "url": "https://turso.tech/"
+  },
+  {
+   "id": "S29",
+   "text": "Today, Pekka's interests lie in the intersection of distributed, database, and operating systems. Prior to ScyllaDB, Pekka was a Linux kernel maintainer, contributing to memory management, virtualization, and other areas. Pekka also did back-end development when Java was the primary server-side tech",
+   "url": "https://turso.tech/about"
+  },
+  {
+   "id": "S30",
+   "text": "Turso is an architecture designed from the ground up for many databases, not one large one.",
+   "url": "https://turso.tech/"
+  }
+ ]
+}

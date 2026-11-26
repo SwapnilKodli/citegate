@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company offers up to 50 tagged resources to start\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S12\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1393, "out": 72, "seconds": 4.688}}

@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Shopify is a customer of Oxide Computer Company\",\n      \"label\": \"UNSUPPORTED\",\n      \"snippet_ids\": []\n    }\n  ]\n}", "usage": {"in": 1403, "out": 60, "seconds": 12.394}}

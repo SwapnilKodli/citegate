@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Gumroad handles all tax obligations worldwide since January 1, 2025\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S18\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1395, "out": 77, "seconds": 5.772}}

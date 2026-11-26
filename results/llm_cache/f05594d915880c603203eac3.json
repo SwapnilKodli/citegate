@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"DuckDuckGo reached 1 Billion anonymous searches\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S22\", \"S23\"]}]}", "usage": {"in": 1450, "out": 53, "seconds": 0.372}}

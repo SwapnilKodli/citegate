@@ -1,0 +1,163 @@
+{
+ "domain": "render.com",
+ "url": "https://render.com/",
+ "pages_read": [
+  "https://render.com/",
+  "https://render.com/about",
+  "https://render.com/pricing"
+ ],
+ "chars": 2256,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Render | The cloud for builders",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S2",
+   "text": "About | Render",
+   "url": "https://render.com/about"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing | Render",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Deploy and scale any app or agent from your first user to your billionth. Build faster on intuitive cloud infrastructure for the modern web.",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Render helps software teams ship products fast and at any scale, hosting applications with a commitment to reliability and uptime.",
+   "url": "https://render.com/about"
+  },
+  {
+   "id": "S6",
+   "text": "Predictable pricing that scales with you.",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Introducing Render Sandboxes: a computer for every agent.",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S8",
+   "text": "We build accessible and reliable cloud infrastructure.",
+   "url": "https://render.com/about"
+  },
+  {
+   "id": "S9",
+   "text": "For individuals building personal projects and prototypes.",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Host dynamic web apps at a public URL",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Render helps software teams ship products fast and at any scale. We host everything from hundred-line prototypes to applications with hundreds of services, all with a relentless commitment to reliability and uptime.",
+   "url": "https://render.com/about"
+  },
+  {
+   "id": "S12",
+   "text": "For teams deploying production-grade apps and agents.",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "How OpenAI’s DX team builds breakout apps on Render",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Render is headquartered in San Francisco, California, with remote team members distributed across the globe. We’re always on the lookout to add kind, thoughtful, and exceptionally talented individuals to our team. Drop us a line if you're motivated by the intersection of individual developer experie",
+   "url": "https://render.com/about"
+  },
+  {
+   "id": "S15",
+   "text": "For teams that need advanced governance and compliance.",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Introducing Render Sandboxes: A computer for every agent",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Explore open roles Explore open roles",
+   "url": "https://render.com/about"
+  },
+  {
+   "id": "S18",
+   "text": "For teams that need dedicated support and uptime SLAs.",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "© Render Inc. All rights reserved.",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S20",
+   "text": "We have raised $258M from world-class investors. Their support of Render's mission helps us to support yours.",
+   "url": "https://render.com/about"
+  },
+  {
+   "id": "S21",
+   "text": "Deploy for free Deploy for free",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Your fastest path to production for Y o u r f a s t e s t p a t h t o p r o d u c t i o n",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Start with Pro Start with Pro",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S24",
+   "text": "f o r any workload any workload a n y w o r k l o a d apps & agents a p p s & a g e n t s workflows w o r k f l o w s APIs & web apps A P I s & w e b a p p s data pipelines d a t a p i p e l i n e s HIPAA apps H I P A A a p p s",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S25",
+   "text": "Start with Scale Start with Scale",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S26",
+   "text": "Intuitive infrastructure to scale any app or agent from your first user to your billionth.",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S27",
+   "text": "Get in touch Get in touch",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Read render.com/agents.md and set up my environment",
+   "url": "https://render.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Are you a VC-funded startup? Get up to $100K in credits with Render for Startups ↗",
+   "url": "https://render.com/pricing"
+  },
+  {
+   "id": "S30",
+   "text": "Start for free Start for free Talk to sales Talk to sales",
+   "url": "https://render.com/"
+  }
+ ]
+}

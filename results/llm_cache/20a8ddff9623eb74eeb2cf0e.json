@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Pushover\u2019s free tier caps users at 1,000 messages per month\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S12\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1986, "out": 81, "seconds": 1.477}}

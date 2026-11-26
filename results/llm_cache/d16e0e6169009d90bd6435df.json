@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Railway gives new users $5 in credits for the first 30 days\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S18\"]}]}", "usage": {"in": 1260, "out": 47, "seconds": 6.195}}

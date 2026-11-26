@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Freshservice pricing starts at $19/agent/month, billed annually\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S9\"]}]}", "usage": {"in": 1343, "out": 46, "seconds": 5.191}}

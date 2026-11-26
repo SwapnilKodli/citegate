@@ -1,0 +1,1 @@
+{"model": "groq:openai/gpt-oss-20b", "tag": "C1", "text": "{\"company\":\"Resend\",\"lines\":[{\"text\":\"Dedicated IPs cost $30 / mo.\"},{\"text\":\"My guess is that this signals you target high\u2011volume senders who need to avoid shared IP spam risk.\"},{\"text\":\"Do you monitor dedicated IP usage per customer?\"}]}", "usage": {"in": 1312, "out": 179, "seconds": 21.528}}

@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "C2", "text": "{\n  \"company\": \"Todoist\",\n  \"founder_first_name\": null,\n  \"founder_evidence\": [],\n  \"enough_info\": false,\n  \"lines\": []\n}", "usage": {"in": 1341, "out": 46, "seconds": 3.134}}

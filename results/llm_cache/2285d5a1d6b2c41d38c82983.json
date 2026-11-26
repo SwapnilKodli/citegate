@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Transistor offers a 30-day free trial\", \"label\": \"CONTRADICTED\", \"snippet_ids\": [\"S22\"]}, {\"line\": 1, \"claim\": \"The free trial includes unlimited episodes\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1559, "out": 81, "seconds": 0.545}}

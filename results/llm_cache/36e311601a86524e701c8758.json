@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Plans start at $12.50 a month\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S3\"]}]}", "usage": {"in": 1230, "out": 42, "seconds": 0.321}}

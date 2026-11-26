@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company has raised $258M from world-class investors.\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S20\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1353, "out": 74, "seconds": 2.184}}

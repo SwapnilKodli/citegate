@@ -1,0 +1,33 @@
+# Compile the research paper and upload the PDF.
+#
+# The development machine has no TeX installation, so this job proves the
+# LaTeX builds and hands back a PDF. Tables and figures are generated from the
+# committed result files by experiments/analyze.py and
+# experiments/build_figures.py before they are committed.
+name: Paper
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "paper/**"
+      - ".github/workflows/paper.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  pdf:
+    name: Build the paper PDF
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: xu-cheng/latex-action@v3
+        with:
+          root_file: citegate.tex
+          working_directory: paper
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paper-pdf
+          path: paper/citegate.pdf

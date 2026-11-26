@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Razorpay built India's First AI Payments Foundation Model\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S13\"]}]}", "usage": {"in": 1154, "out": 48, "seconds": 0.427}}

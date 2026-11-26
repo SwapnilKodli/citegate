@@ -1,0 +1,163 @@
+{
+ "domain": "fly.io",
+ "url": "https://fly.io/",
+ "pages_read": [
+  "https://fly.io/",
+  "https://fly.io/about/",
+  "https://fly.io/pricing/"
+ ],
+ "chars": 2315,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Fly.io | Deploy apps and agents on hardware-isolated VMs",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S2",
+   "text": "About us · Fly",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing · Fly",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S4",
+   "text": "Deploy apps, agents, and databases on hardware-isolated VMs. Pay only for the seconds they run. Sign up free.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S5",
+   "text": "Meet the Fly.io team. We've been building a developer-focused public cloud on our own hardware since 2017, from a company spread across six continents.",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S6",
+   "text": "What Fly.io costs: per-second Machines pricing, metered Sprites usage, Managed Postgres cluster plans, support tiers and compliance.",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S7",
+   "text": "App VMs Fly Machines: fast-booting VMs for production apps, in 18 regions.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S8",
+   "text": "Hi, it's us, Fly.io. We hate these things as much as anyone, but the marketing gods demand conversion metrics.",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S9",
+   "text": "Start for free,",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S10",
+   "text": "Agent sandboxes Fly Sprites: fast-starting, hardware-isolated sandboxes. Always on, scaling to zero when idle.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S11",
+   "text": "We set analytics cookies to measure traffic and ad conversion on our marketing and docs pages. These cookies only cover logged-out visits, never what you do in the dashboard.",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S12",
+   "text": "Compute bills by the second, storage on what you provision.",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S13",
+   "text": "Managed Postgres Backups and failover built in.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S14",
+   "text": "Read all about it in our Privacy Policy .",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S15",
+   "text": "Pick a plan",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S16",
+   "text": "Volumes Local NVMe disks for your VMs.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S17",
+   "text": "Private Networking Autoscaling Zero Downtime Deploys Granular Routing Monitoring MCP Server",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S18",
+   "text": "Both plans run the same platform. Free covers small projects every month; Pay As You Go has no caps. Switch whenever you like.",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S19",
+   "text": "Vector database Embeddings next to your compute.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S20",
+   "text": "Blog Infra Log Changelog Status Toolbox Turnout Phoenix Files Laravel Bytes Ruby Dispatch Django Beats JavaScript Journal",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S21",
+   "text": "Up to 3 Machines and 3 Sprites",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S22",
+   "text": "Private networking Every workload on a private network by default.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S23",
+   "text": "What’s This All About?",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S24",
+   "text": "A Developer Managed Postgres database, paid from the $5",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S25",
+   "text": "Global routing Requests land on the closest healthy instance.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S26",
+   "text": "Fly.io is a new, developer-focused public cloud: Easy to deploy on, powerful to grow on. We’ve been hammering on this thing since 2017, and we think it’s pretty great.",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S27",
+   "text": "At $5, you move to Pay As You Go and keep running",
+   "url": "https://fly.io/pricing/"
+  },
+  {
+   "id": "S28",
+   "text": "Connectors Pre-built connections to the services agents use, like GitHub and Slack. Credentials never enter the computer.",
+   "url": "https://fly.io/"
+  },
+  {
+   "id": "S29",
+   "text": "Meet the team",
+   "url": "https://fly.io/about/"
+  },
+  {
+   "id": "S30",
+   "text": "Credit card required. The $5 covers Machines, Sprites, volumes, bandwidth and networking, and a Developer Managed Postgres database. Partner databases and extensions aren't available on Free.",
+   "url": "https://fly.io/pricing/"
+  }
+ ]
+}

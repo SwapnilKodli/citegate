@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Migadu consolidates all your email addresses and domains at a flat price\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S4\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1551, "out": 73, "seconds": 4.993}}

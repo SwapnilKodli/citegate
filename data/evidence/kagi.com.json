@@ -1,0 +1,163 @@
+{
+ "domain": "kagi.com",
+ "url": "https://kagi.com/",
+ "pages_read": [
+  "https://kagi.com/",
+  "https://kagi.com/teams",
+  "https://kagi.com/pricing"
+ ],
+ "chars": 2468,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Kagi Search - Better search results. No ads.",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Kagi for Teams - Kagi Search",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S3",
+   "text": "Kagi Search Pricing and Plans - Kagi Search",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Better search results. No ads. We pull from the leading search engines, then re-rank everything and filter out spam.",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Better search results with no ads. Welcome to Kagi (pronounced kah-gee), a paid search engine that gives power back to the user.",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S6",
+   "text": "Kagi has no ads, no tracking, no noise, and is fully funded by its users. We deliver fast, private, high-quality search. By joining, you're not just paying for a service; you're helping build a better web.",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Search Assistant Mail News Translate Maps Summarize",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Assistant Mail News Translate Maps Summarize",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S9",
+   "text": "Explore Kagi Search and Assistant with privacy-first tech",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Blog Sign up for free Sign in opens in a new tab",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Blog Sign up for free Sign in Main menu Menu Close",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S12",
+   "text": "Enough searches to get you going",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Take back control of search with features no other engine has.",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Bring Kagi to work for your team",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S15",
+   "text": "Kagi Assistant with Quick mode and plenty of interactions",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "We make searching the Internet fun again. With a few extra treats to put you in control of your results.",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Kagi is redefining workplace AI with a powerful suite of ad-free search and AI assistant tools, customizable plans, and a commitment to keeping your organization's data private and secure.",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S18",
+   "text": "Kagi Assistant with Quick mode and a larger monthly usage allowance",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "What makes Kagi different:",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Built for modern teams",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S21",
+   "text": "Kagi Assistant with Research mode and flagship models",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "You decide what you see. Rank sites up or down, or block the ones you never want to see. Focus on the sites that fit your needs with Search Lenses, and hide AI-generated images with SlopStop. Turn off features you don’t use, change the font, and make search yours.",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Simple pricing, powerful features, private & secure.",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S24",
+   "text": "Kimi K3, GLM-5.3, Claude 5.5 Sonnet, Claude 5.5 Opus, Claude Fable 5.1, Qwen3.8 Max, GPT-6 Astra, GPT-6.1 Sol, GPT-5.6 Terra, ChatGPT, DeepSeek V4 Pro, Gemini 3.5 Flash Lite, Gemini 3.8 Flash, Gemini 4 Argon, Muse Spark 1.3, Grok 4.7, Mistral Large 4, Mistral Medium 3.5, Nemotron 3 Ultra",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "\"Using Kagi is an absolute joy.\"",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Kagi’s ad-free proprietary search engine provides higher-quality results with no ads, no tracking.",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S27",
+   "text": "Highest level support for Kagi's mission",
+   "url": "https://kagi.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "\"I immediately bought a family plan.\"",
+   "url": "https://kagi.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Access leading AI models from OpenAI, Google, Anthropic, Mistral, and Meta in one secure workspace.",
+   "url": "https://kagi.com/teams"
+  },
+  {
+   "id": "S30",
+   "text": "Upgrade or downgrade at any time; your unused balance will be pro-rated and applied to your new plan.",
+   "url": "https://kagi.com/pricing"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Every plan includes unlimited users\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S11\"]}, {\"line\": 1, \"claim\": \"Every plan includes unlimited components\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S11\"]}]}", "usage": {"in": 1258, "out": 70, "seconds": 0.355}}

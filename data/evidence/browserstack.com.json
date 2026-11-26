@@ -1,0 +1,163 @@
+{
+ "domain": "browserstack.com",
+ "url": "https://browserstack.com/",
+ "pages_read": [
+  "https://www.browserstack.com:443/",
+  "https://www.browserstack.com:443/company",
+  "https://www.browserstack.com:443/pricing"
+ ],
+ "chars": 1945,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Most Reliable App & Cross Browser Testing Platform | BrowserStack",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S2",
+   "text": "About Us | BrowserStack",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S3",
+   "text": "BrowserStack Pricing | Plans Starting From Just $12.50 A Month",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Instant access to 3500+ browsers and real iOS and Android devices for cross browser testing. Ship apps and websites that work for everyone, every time. Get Free Trial.",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S5",
+   "text": "Know more about our mission, the founders and our journey to become the most reliable mobile app and browser testing company",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S6",
+   "text": "Plans for Freelancers, Teams & Enterprises across Browser & Mobile App Testing. Buy a Monthly plan or Save by buying an Annual plan. Get Started for Free.",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Popular products for your test stack",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S8",
+   "text": "Our vision is to be the testing platform for the internet",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S9",
+   "text": "Let's chat! When's a good time to talk?",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Test websites and web apps on real browsers",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S11",
+   "text": "BrowserStack powers today’s digital economy to build quality and bug-free software at speed—the same software that’s changing the world.",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S12",
+   "text": "Request received! We will respond back shortly to",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Test iOS & Android mobile apps on real devices",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S14",
+   "text": "Meet our Customer Read case studies",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S15",
+   "text": "Live events with industry experts View Events",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Automate accessibility compliance for websites & mobile apps",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S17",
+   "text": "Trusted by more than 50,000 customers across 135+ countries",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S18",
+   "text": "Success stories from our customers View Case Studies",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "30,000+ real iOS & Android devices",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S20",
+   "text": "What we do",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S21",
+   "text": "Calculating test automation ROI View Guide",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Learn how to set up & configure",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S23",
+   "text": "Testing in the DevOps cycle is getting increasingly complex",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S24",
+   "text": "Perfect, just a few more details...",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Network with the best in testing",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S26",
+   "text": "4 billion active users accessing the internet through 9,000 distinct devices, 21 different operating systems, and 8 major browser engines. We need to ensure their websites and applications render so customers have a good user experience.",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S27",
+   "text": "Tell us a bit more to help us serve you better.",
+   "url": "https://www.browserstack.com:443/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Hear from the best in testing",
+   "url": "https://www.browserstack.com:443/"
+  },
+  {
+   "id": "S29",
+   "text": "BrowserStack’s cloud platform helps remove that complexity",
+   "url": "https://www.browserstack.com:443/company"
+  },
+  {
+   "id": "S30",
+   "text": "We have received your query, please wait for our team to get in touch with you.",
+   "url": "https://www.browserstack.com:443/pricing"
+  }
+ ]
+}

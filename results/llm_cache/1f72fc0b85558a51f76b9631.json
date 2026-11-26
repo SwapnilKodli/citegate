@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Resend started as an open-source project in 2022\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S17\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1468, "out": 75, "seconds": 3.372}}

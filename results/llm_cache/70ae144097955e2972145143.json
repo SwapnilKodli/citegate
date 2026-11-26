@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company's flat monthly rate has not changed since the service launched in 2009\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S21\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1600, "out": 80, "seconds": 22.412}}

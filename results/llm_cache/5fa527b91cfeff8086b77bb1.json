@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"The free plan includes 1000 transactions per month\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}, {\"line\": 1, \"claim\": \"The free plan has no monthly fee\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1159, "out": 72, "seconds": 0.558}}

@@ -1,0 +1,163 @@
+{
+ "domain": "sourcehut.org",
+ "url": "https://sourcehut.org/",
+ "pages_read": [
+  "https://sourcehut.org/",
+  "https://sourcehut.org/pricing/",
+  "https://sourcehut.org/blog/"
+ ],
+ "chars": 2361,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "sourcehut - the hacker's forge",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S2",
+   "text": "sourcehut pricing - the hacker's forge",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S3",
+   "text": "What's cooking on SourceHut? Q2 2026",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S4",
+   "text": "sourcehut is a network of useful open source tools for software project maintainers and collaborators, including git repos, bug tracking, continuous integration, and mailing lists.",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S5",
+   "text": "All users who host projects on SourceHut are expected to pay according to their means. Choose the subscription plan most appropriate to your means — there is no difference between the subscriptions besides price.",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S6",
+   "text": "May 28, 2026 by Drew DeVault & Conrad Hoffmann",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S7",
+   "text": "sourcehut blog pricing community merchandise Go to sr.ht",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S8",
+   "text": "Products & prices",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S9",
+   "text": "What's cooking on SourceHut? Q1 2026",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S10",
+   "text": "August 27, 2026 by Drew DeVault",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S11",
+   "text": "Service tier Monthly price Amateur hackers",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S12",
+   "text": "February 18, 2026 by Drew DeVault & Conrad Hoffmann",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S13",
+   "text": "From the blog",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S14",
+   "text": "All service tiers include full access to all services.",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S15",
+   "text": "Proposed price increases for SourceHut",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S16",
+   "text": "Changes to SourceHut's terms of service regarding LLMs",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S17",
+   "text": "† VAT not included. Applicable taxes are calculated based on your billing address during checkout.",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S18",
+   "text": "December 1, 2025 by Drew DeVault",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S19",
+   "text": "Welcome to sourcehut! This suite of open source tools is the software development platform you've been waiting for. We've taken the wisdom of the most successful open-source communities and turned it into a platform of efficient engineering tools.",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S20",
+   "text": "Not sure if you can afford it?",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S21",
+   "text": "What's cooking on SourceHut? Q4 2025",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S22",
+   "text": "Many features work without an account",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S23",
+   "text": "SourceHut never asks for payment from anyone whose financial situation would not comfortably support their subscription fee. We are committed to never pricing anyone out of using our services — hundreds of people have applied for and received financial aid for any number of reasons. Please contact s",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S24",
+   "text": "November 20, 2025 by Drew DeVault & Conrad Hoffman",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S25",
+   "text": "100% free and open source software",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S26",
+   "text": "Just here to contribute? Payment is only required for users who wish to host their own projects on SourceHut. If you're just here to contribute to an existing project, feel free to sign up for an account without paying for it. And many features don't even require an account!",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S27",
+   "text": "What's cooking on SourceHut? Q3 2025",
+   "url": "https://sourcehut.org/blog/"
+  },
+  {
+   "id": "S28",
+   "text": "Supports hundreds of free software projects",
+   "url": "https://sourcehut.org/"
+  },
+  {
+   "id": "S29",
+   "text": "Want to self host? SourceHut is 100% open source . If you have your own infrastructure, you can run it yourself. Head over to installation docs to get started.",
+   "url": "https://sourcehut.org/pricing/"
+  },
+  {
+   "id": "S30",
+   "text": "September 1, 2025 by Drew DeVault & Conrad Hoffman",
+   "url": "https://sourcehut.org/blog/"
+  }
+ ]
+}

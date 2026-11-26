@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The free plan allows 5 monitors\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S4\",\n        \"S6\",\n        \"S28\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1444, "out": 81, "seconds": 3.054}}

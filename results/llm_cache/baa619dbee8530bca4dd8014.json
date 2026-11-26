@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Free covers up to 3 Machines and 3 Sprites\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S21\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1363, "out": 72, "seconds": 1.247}}

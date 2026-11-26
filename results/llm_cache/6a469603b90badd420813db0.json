@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Domains cost $20 per month\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S15\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1460, "out": 67, "seconds": 49.751}}

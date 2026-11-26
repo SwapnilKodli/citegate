@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"In 2014, Michael Bruderer and Dejan Strbac launched CityPrize.ch in Z\u00fcrich.\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S5\"]}]}", "usage": {"in": 1521, "out": 58, "seconds": 0.413}}

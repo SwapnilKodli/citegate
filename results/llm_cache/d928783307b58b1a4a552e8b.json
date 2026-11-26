@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Clerk pricing starts free for up to 50,000 monthly retained users\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S6\"]}]}", "usage": {"in": 1254, "out": 50, "seconds": 0.32}}

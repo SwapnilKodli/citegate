@@ -1,0 +1,163 @@
+{
+ "domain": "savvycal.com",
+ "url": "https://savvycal.com/",
+ "pages_read": [
+  "https://savvycal.com/",
+  "https://savvycal.com/company",
+  "https://savvycal.com/pricing"
+ ],
+ "chars": 2269,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Scheduling Software Everyone Will Love · SavvyCal",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Company · SavvyCal",
+   "url": "https://savvycal.com/company"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing: Plans from $10 per User per Month · SavvyCal",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "SavvyCal is a scheduling tool for sharing booking links. Invitees can overlay their own calendar on your link to find a time, and you control buffers, limits, and preferred times.",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Our mission is to cut the friction and awkwardness out of scheduling time with people.",
+   "url": "https://savvycal.com/company"
+  },
+  {
+   "id": "S6",
+   "text": "SavvyCal Basic is $10 per user per month billed annually, or $12 monthly. Premium is $200 per user per year or $20 monthly, and adds custom domains, delegation, and paid bookings. Free to sign up, with a 30-day money-back guarantee.",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "The fresh way to find a time to meet.",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S8",
+   "text": "A small team with big ambitions.",
+   "url": "https://savvycal.com/company"
+  },
+  {
+   "id": "S9",
+   "text": "Plans from $10 per user per month.",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "You’ll love it for the flexible controls that keep your calendar sane. They’ll love it for the ultra-convenient booking experience.",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Independent, on purpose",
+   "url": "https://savvycal.com/company"
+  },
+  {
+   "id": "S12",
+   "text": "Kick the tires for free and only upgrade when you’re ready to share your links.",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Try SavvyCal risk-free See plans & pricing",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S14",
+   "text": "We’re an indie SaaS company with a little bit of financial backing from TinySeed and a few angel investors. We believe sustainable, organic growth is the best way to build a lasting company.",
+   "url": "https://savvycal.com/company"
+  },
+  {
+   "id": "S15",
+   "text": "Everything you need to share a link and get booked.",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Backed by a 30-day money-back guarantee",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S17",
+   "text": "SavvyCal was founded by Derrick Reimer , who previously co-founded Drip.com.",
+   "url": "https://savvycal.com/company"
+  },
+  {
+   "id": "S18",
+   "text": "$120 per user billed annually, or $12 per user billed monthly.",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Let’s find a time to talk through your project.",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S20",
+   "text": "The people behind SavvyCal",
+   "url": "https://savvycal.com/company"
+  },
+  {
+   "id": "S21",
+   "text": "Unlimited scheduling links and polls A link for every kind of meeting, and polls for group times",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Su Mo Tu We Th Fr Sa 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Unlimited calendars Google, Microsoft, iCloud, and Fastmail, all checked for conflicts",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S24",
+   "text": "9 am 10 am 11 am 12 pm 1 pm 2 pm 3 pm 4 pm 5 pm",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S25",
+   "text": "Team scheduling Round robin and shared-availability links",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S26",
+   "text": "Lunch w/ Alex 12 – 1pm",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S27",
+   "text": "Optimized availability Cluster meetings together and defend your focus time",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Leave a lasting impression",
+   "url": "https://savvycal.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Your brand, not ours. Clients book you on your own domain and hear from you, not SavvyCal.",
+   "url": "https://savvycal.com/pricing"
+  },
+  {
+   "id": "S30",
+   "text": "You can feel confident sending a SavvyCal link . We’ve replaced the “click-a-day, then click-a-time” routine with a high-fidelity week view, so recipients see every option at once.",
+   "url": "https://savvycal.com/"
+  }
+ ]
+}

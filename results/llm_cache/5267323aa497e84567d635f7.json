@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"People and agents start over 1 million new projects on Netlify every week.\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S5\"]}]}", "usage": {"in": 1249, "out": 51, "seconds": 0.51}}

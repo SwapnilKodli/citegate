@@ -1,0 +1,163 @@
+{
+ "domain": "write.as",
+ "url": "https://write.as/",
+ "pages_read": [
+  "https://write.as/",
+  "https://write.as/about",
+  "https://write.as/pricing"
+ ],
+ "chars": 1886,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Write.as — A place for focused writing.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S2",
+   "text": "Write.as is the easiest way to publish your writing on the web.",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing — Write.as",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Type words, put them on the internet. Reach friends and family no matter where they live online.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S5",
+   "text": "Write.as is the easiest way to share your writing on the web.",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S6",
+   "text": "Simple writing and publishing for just $6 / month.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Start a minimal blog. Keep your privacy.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S8",
+   "text": "Create a journal, newsletter, space for your thoughts. Reach people with your ideas, and form new connections. Keep loved ones in the loop, free from social media. Write.as is a simple, modern, and ad-free web pub­lish­ing platform.",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S9",
+   "text": "Create a clean, ad-free home for your writing on the web.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Share beautifully simple photos and galleries.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S11",
+   "text": "The editor only gives you what you need to write, and auto­ma­ti­cally saves while you type.",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S12",
+   "text": "Start a blog and instantly publish your writing without distractions.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Accept writing submissions, no signup required.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S14",
+   "text": "Start a minimal blog",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S15",
+   "text": "Includes our plain text editor, Write.as branding, and one blog.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Start a conversation around your blog.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S17",
+   "text": "No comments, spam, likes, or dis­trac­tions — just your words in your own digital space.",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S18",
+   "text": "Build a permanent, pro­fes­sion­al home for your writing.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Type words, put them on the internet.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S20",
+   "text": "Privacy by default",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S21",
+   "text": "Includes custom themes, newsletters, photo hosting, and up to three blogs.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Write an essay without signing up,",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S23",
+   "text": "We don't collect your personal data, so you can write freely. Publish anonymously or under any name you choose.",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S24",
+   "text": "Write, collaborate, and publish to a shared publication.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Welcome back to the internet",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S26",
+   "text": "A Permanent Writing Space",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S27",
+   "text": "Includes all Pro features, one-time add-ons, and support for multiple users.",
+   "url": "https://write.as/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "The internet is for connecting with people. Write.as helps you reach them no matter where they live online.",
+   "url": "https://write.as/"
+  },
+  {
+   "id": "S29",
+   "text": "Give your writing the digital home it deserves, on your own domain, on a service that will still be with you tomorrow.",
+   "url": "https://write.as/about"
+  },
+  {
+   "id": "S30",
+   "text": "+$15 / month +$18 / month",
+   "url": "https://write.as/pricing"
+  }
+ ]
+}

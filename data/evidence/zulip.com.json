@@ -1,0 +1,163 @@
+{
+ "domain": "zulip.com",
+ "url": "https://zulip.com/",
+ "pages_read": [
+  "https://zulip.com/",
+  "https://zulip.com/team/",
+  "https://zulip.com/case-studies/"
+ ],
+ "chars": 3009,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Zulip — organized team chat",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S2",
+   "text": "The Zulip team",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S3",
+   "text": "Case studies | Zulip",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S4",
+   "text": "Zulip is an organized team chat app for distributed teams of all sizes.",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Zulip has the most active open-source development community of any team chat software, with over 1,500 code contributors, and 97+ people with 100+ commits.",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S6",
+   "text": "Real-world examples of Zulip in use for business, education, research, open-source projects, and communities.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S7",
+   "text": "Efficient distributed team management at iDrift AS",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Learn about the people behind Zulip!",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S9",
+   "text": "Does choosing Zulip really make a difference? Read about how Zulip has transformed communication across industries and use cases.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S10",
+   "text": "Easy communication for 1000 agents at GUT contact",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Over 1,500 people have contributed to the Zulip codebase, from high school students to 30 year industry veterans, from people launching new careers to people looking for community. Meet the team below!",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S12",
+   "text": "Zulip’s organized team chat app makes communication dramatically more efficient than other popular apps like Slack and Microsoft Teams, which push teams towards chaotic and disruptive communication patterns.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S13",
+   "text": "Managing hundreds of projects at End Point Dev",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S14",
+   "text": "The Zulip Foundation",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S15",
+   "text": "But don't just take our word for it. Across diverse, demanding organizations in business , education and research , and open-source projects and communities , the case studies below feature Zulip users describing in detail how Zulip supports and transforms communication for the better.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S16",
+   "text": "Worldwide operations and AI at WindBorne",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Zulip is stewarded by the Zulip Foundation , with a mission of developing the best possible team chat experience, with a particular focus on public-interest organizations and communities. The Zulip Foundation fully owns Kandra Labs, the company responsible for hosting , supporting , and improving Zu",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S18",
+   "text": "While Slack worked reasonably well for real-time chat, busy Slack channels hindered async discussions. iDrift AS evaluated and adopted Zulip in 2020.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S19",
+   "text": "More efficient communication than Slack at Semsee",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Board of Directors",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S21",
+   "text": "GUT contact offers flexibility to work from one of 10 offices across 3 countries, or from home. Zulip keeps teams in sync across all job functions.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S22",
+   "text": "Organized chat for 1000s of students at TUM",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Tim Abbott, Zulip’s founder, and project leader from 2015 to May 2026.",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S24",
+   "text": "For nearly a decade, Zulip has been a virtual office for End Point’s distributed team. Discussing projects in Zulip channels keeps everyone informed.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S25",
+   "text": "Communication hub across 6 continents at UCSD",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Greg Price, Zulip's long-time mobile team lead, who had a cofounder-like role from 2017 to May 2026.",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S27",
+   "text": "Zulip is WindBorne's irreplaceable hub for coordinating work ranging from balloon launches around the globe to developing state-of-the-art AI models.",
+   "url": "https://zulip.com/case-studies/"
+  },
+  {
+   "id": "S28",
+   "text": "Connecting across generations at the National University of Córdoba",
+   "url": "https://zulip.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Alya Abbott, Zulip’s long-time product lead, who had a cofounder-like role from 2021 to May 2026.",
+   "url": "https://zulip.com/team/"
+  },
+  {
+   "id": "S30",
+   "text": "New Semsee employees adapt easily to Zulip’s organized conversations. They quickly develop an intuition for when to start a new topic, and what topic names work well.",
+   "url": "https://zulip.com/case-studies/"
+  }
+ ]
+}

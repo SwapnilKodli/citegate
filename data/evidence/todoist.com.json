@@ -1,0 +1,163 @@
+{
+ "domain": "todoist.com",
+ "url": "https://todoist.com/",
+ "pages_read": [
+  "https://www.todoist.com/",
+  "https://www.todoist.com/teamwork",
+  "https://www.todoist.com/pricing"
+ ],
+ "chars": 2379,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Todoist | A To-Do List to Organize Your Work & Life",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Team productivity (made simple) - Todoist",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing | Todoist",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Trusted by 30 million people and teams. Todoist is the world's favorite task manager and to-do list app. Finally become focused, organized and calm.",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Keep track of your shared tasks, projects, and deadlines. Trusted by teams who have better things to do than overcomplicate it. Start for free.",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S6",
+   "text": "Start for free, then find the plan that’s right for you. Try Pro or Business to unlock features to do your best work.",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Join 50+ million professionals who simplify work and life with the world’s #1 to-do list app.",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Stop carrying the team. Start leading it.",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S9",
+   "text": "Plans and pricing",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Capture tasks at the speed of thought",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Keep your team’s tasks, context, and decisions out of your head and into a shared system. Trusted by leaders who are done being the bottleneck.",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S12",
+   "text": "Start organizing your life for free",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "We’ve spent over a decade refining Todoist to be an extension of your mind. Capture and organize tasks instantly using easy-flowing, natural language.",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S14",
+   "text": "50k+ teams like yours manage their work with Todoist",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S15",
+   "text": "$60 billed yearly US $7 per month",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Achieve mental clarity by sorting tasks into Today, Upcoming, or using custom filters. See only what you need, when you need it.",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Put the context where the work lives",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S18",
+   "text": "Create a free account Manage subscription",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Make the most of your time. Schedule due dates, visualize your week in calendar view, and set recurring tasks with ease.",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Comments, decisions, and context stay inside the task they belong to. Not in your head or in a DM you have to relay.",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S21",
+   "text": "Everything in Pro for every member, plus:",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "A home for your team’s tasks",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S23",
+   "text": "View, join and create projects in your team workspace to make sharing work easy. (You can make team projects private, too.)",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S24",
+   "text": "Unlimited message history in Todoist Comms Beta",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Give your team a shared space to collaborate and stay on top of it all – alongside but separate from your personal tasks and projects.",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Assign responsibility directly to yourself or your teammates from anywhere in the app. If you can see a task, you can assign a task.",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S27",
+   "text": "In label, filter, and personal project views",
+   "url": "https://www.todoist.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Enterprise-grade security with SOC2 Type II certification.",
+   "url": "https://www.todoist.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Comment & share files within tasks to keep discussion and resources in perfect context with your team.",
+   "url": "https://www.todoist.com/teamwork"
+  },
+  {
+   "id": "S30",
+   "text": "Join 50 million+ people who rely on Todoist to manage work and life Let Todoist do more of life’s heavy lifting",
+   "url": "https://www.todoist.com/pricing"
+  }
+ ]
+}

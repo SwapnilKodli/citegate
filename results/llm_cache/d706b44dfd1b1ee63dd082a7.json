@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Nexus Mods saw a 9x revenue uplift in China\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S16\"]}]}", "usage": {"in": 1374, "out": 44, "seconds": 0.383}}

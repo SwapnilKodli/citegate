@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"People and agents start over 1 million new projects on Netlify every week\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S5\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1282, "out": 74, "seconds": 1.443}}

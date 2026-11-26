@@ -1,0 +1,284 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{cite}
+\input{tables/macros.tex}
+
+\begin{document}
+
+\title{CiteGate: A Code-Side Citation Gate for Grounded Large Language Model Generation from Web Evidence}
+
+\author{\IEEEauthorblockN{Swapnil Kashinath Kodliwadmath}
+\IEEEauthorblockA{Department of Computer Science and Engineering\\
+Dayananda Sagar University, Bengaluru, India\\
+USN: ENG23CS0665}}
+
+\maketitle
+
+\begin{abstract}
+Systems that ask a large language model (LLM) to write from retrieved text commonly stack three safeguards against hallucination: supply the evidence, require a citation for every claim, and check the draft in code before showing it. We measure what each layer contributes in a deployed tool that reads a company website and drafts three lines to its founder. On \nSites{} websites and three LLMs we compare four conditions (no evidence, evidence, evidence with citations, and citations with a deterministic code gate that returns failed drafts to the model), scoring groundedness with LLM judges at the level of atomic claims and with a deterministic number check. Without evidence, \flagZero\% of outputs contain a claim the site does not support. Supplying evidence cuts this to \flagOne\%. Requiring citations and adding the code gate do not reduce it further (\flagTwo\% and \flagThree\%). The gate rejected about one draft in twelve at a cost of about 12\% more tokens, but its rejections concerned derived numbers and format, not fabricated facts, and four of its eleven rule rejections were defects in the gate, which we repair and verify by replaying stored drafts. An error-injection study shows the boundary of what code can check: the gate catches 100\% of planted numeric errors and 0\% of planted named-entity errors. A judge from an unrelated model family agrees with the primary judge on the factual line ($\kappa=\auditCLineKappa$) but not on whether hedged inferences count as claims, so absolute rates under evidence are judge-dependent while the ranking of conditions is not.
+\end{abstract}
+
+\begin{IEEEkeywords}
+large language models, hallucination, grounded generation, citations, guardrails, retrieval-augmented generation, LLM evaluation
+\end{IEEEkeywords}
+
+%% ---------------------------------------------------------------------------
+\section{Introduction}
+
+Large language models (LLMs) built on the Transformer~\cite{vaswani2017attention} write fluent text whether or not the facts in it are true. Such \emph{hallucination} is well documented~\cite{ji2023survey,huang2025survey}, and it is most costly in short, personalised text that a person will send under their own name. A sales email that congratulates a founder on a funding round that never happened is worse than no email.
+
+The standard remedy is to give the model evidence and ask it to stay inside it, as in retrieval-augmented generation (RAG)~\cite{lewis2020rag}. A stronger version asks the model to cite the passage behind every claim~\cite{gao2023alce}. A third layer, common in deployed systems but rarely measured, checks the draft in ordinary code before it is shown: do the cited passages exist, and does every number in the text appear in the evidence? A failed draft is sent back to the model with the named problems.
+
+Each layer adds prompt tokens, engineering effort or extra model calls, and practitioners add them on intuition. This paper measures what each one buys in a real system. The system is \emph{site-opener}, a tool written by the author that reads a company's website and drafts the first three lines of an email to its founder. It already implements all three layers, which makes a controlled ablation possible by switching them off one at a time.
+
+\textbf{Research questions.}
+\begin{itemize}
+\item RQ1: How much does supplying evidence, requiring citations, and adding a code gate each reduce unsupported claims?
+\item RQ2: What does the code gate cost in model calls and tokens, and does it make the text less specific?
+\item RQ3: Which kinds of error can a deterministic gate catch, and which need a model-based checker?
+\end{itemize}
+
+The contributions are:
+\begin{enumerate}
+\item A four-condition ablation (closed-book, evidence, citations, citations with a code gate) over \nSites{} company websites and \nModels{} LLMs, in which the last two conditions are paired by construction.
+\item A claim-level groundedness evaluation by an LLM judge, audited by two further judges, one from an unrelated model family, and reported with bootstrap confidence intervals over sites.
+\item An error-injection study that plants known-false statements in verified outputs and measures detection by the code gate and by each judge, separating what code can check from what it cannot.
+\item A released implementation in which every model call is cached, so all reported numbers regenerate from stored results.
+\end{enumerate}
+
+We find that evidence does almost all of the work. Citations and the gate do not lower the judged rate of unsupported claims, the gate's own rejections are a mix of intended catches and its own defects, and a deterministic gate is a complete check for numbers and no check at all for invented entities. We report these results as measured, including the limits of the judges used to obtain them.
+
+%% ---------------------------------------------------------------------------
+\section{Related Work}
+
+\textbf{Hallucination and attribution.} Surveys by Ji et al.~\cite{ji2023survey} and Huang et al.~\cite{huang2025survey} separate errors that contradict the source from those that cannot be verified from it. Rashkin et al.~\cite{rashkin2023ais} formalise the second notion as \emph{attributable to identified sources}, which is the property measured here: a claim counts as supported only if the supplied snippets state it, whether or not it is true in the world. FActScore~\cite{min2023factscore} introduced scoring by atomic claims, and the TRUE benchmark~\cite{honovich2022true} compared automatic factual-consistency metrics. Our judges follow the atomic-claim approach.
+
+\textbf{Generation with citations.} ALCE~\cite{gao2023alce} benchmarks LLMs that answer questions with citations and finds that even strong models leave a large share of statements without full support. Liu et al.~\cite{liu2023verifiability} audit commercial generative search engines and report that many cited sentences are not supported by their citations. Both show that asking for citations does not by itself guarantee support, which motivates measuring the citation step and the checking step separately.
+
+\textbf{Verification and revision.} RARR~\cite{gao2023rarr} retrieves evidence for a finished draft and edits unsupported parts. Chain-of-Verification~\cite{dhuliawala2024cove} has the model plan and answer verification questions about its own draft, Self-Refine~\cite{madaan2023selfrefine} iterates on self-generated feedback, and Self-RAG~\cite{asai2024selfrag} trains a model to critique its own retrieval and output. SelfCheckGPT~\cite{manakul2023selfcheck} detects hallucination from disagreement among sampled outputs. In all of these the checker is itself a model. The gate studied here is deterministic code, so it adds no model call when a draft passes and its verdicts are reproducible; the price, quantified in Section~\ref{sec:inject}, is that it only sees what a rule can express.
+
+\textbf{Guardrails and structured output.} Toolkits such as NeMo Guardrails~\cite{rebedea2023nemo} place programmable checks around an LLM, and constrained decoding~\cite{willard2023guided} guarantees that output parses against a schema. These guarantee form. The gate here relies on a JSON schema for form and adds checks on content against the evidence.
+
+\textbf{LLM judges.} RAGAs~\cite{es2024ragas} popularised LLM-based faithfulness scoring for RAG, and Zheng et al.~\cite{zheng2023judging} studied the agreement of LLM judges with people. Judges can favour text from their own model family~\cite{panickssery2024self}. We therefore use a primary judge that is not a generator, audit it with a judge that shares no family with any model in the study, and treat neither as ground truth.
+
+%% ---------------------------------------------------------------------------
+\section{System}
+
+Fig.~\ref{fig:arch} shows the pipeline. Structure is built by code and the model is asked only for wording.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/architecture.pdf}
+\caption{The site-opener pipeline. Code fetches and numbers the evidence, the model writes three cited lines, and a code gate checks the draft against the evidence. A failed draft returns to the model with the named problems.}
+\label{fig:arch}
+\end{figure*}
+
+\textbf{Evidence.} Given a site address, the system fetches the home page and up to two further pages chosen by path (about, team, pricing). It refuses addresses that resolve to private networks. Each page is parsed into text blocks, which are deduplicated, interleaved across pages and capped. The result is a list of numbered snippets, S1 to at most S30, each at most 300 characters.
+
+\textbf{Generation.} The model receives the snippets and a fixed instruction: line~1 states the most specific fact on the site, line~2 gives the writer's hedged guess about what that fact implies, and line~3 asks one short question. The output is JSON in which each line carries the ids of the snippets that support it.
+
+\textbf{Code gate.} The validator checks the draft without calling a model. \emph{Grounding rules}: every cited id must exist; line~1 must cite at least one snippet; every number in any line, written in digits or words, must equal a number in the evidence after normalising forms such as ``40k'' and ``40,000''; a founder name may be used only if it appears in the evidence. \emph{Format rules}: exactly three lines, at most 30 words each, no exclamation marks, no phrase from a list of sales clich\'es, and no greeting inside a line. If any rule fails, the problems are appended to the prompt as a list and the model is called again, up to three calls in total. A draft that still fails is shown with its warnings.
+
+%% ---------------------------------------------------------------------------
+\section{Experimental Setup}
+
+\textbf{Sites.} We listed 74 company websites, mostly software businesses with public about and pricing pages. A site was kept if its \texttt{robots.txt} allowed fetching and it yielded at least 1{,}500 characters of server-rendered text, which left \nSites{} sites. Each was fetched once and its snippets were frozen to disk, so every model and condition saw identical evidence. For the experiments the evidence was capped at 30 snippets and 5{,}000 characters per site.
+
+\textbf{Conditions.} Four conditions isolate the three layers:
+\begin{itemize}
+\item \textbf{C0, closed-book.} The model sees only the site address and writes from what it knows.
+\item \textbf{C1, evidence.} The model sees the snippets and is told to use only them. No citations are requested.
+\item \textbf{C2, citations.} The production prompt: each line must cite snippet ids.
+\item \textbf{C3, citations and code gate.} C2 followed by the gate with retries.
+\end{itemize}
+The style instructions are the same in all four. The first call of C3 is the C2 call itself, so C3 differs from C2 only where the gate rejected the first draft, and the two form a paired comparison.
+
+\textbf{Models.} Three generators were used at temperature 0.5, the production setting: \texttt{gpt-oss-20b} and \texttt{gpt-oss-120b}, two open-weight models of different size served by Groq, and \texttt{gemini-3.5-flash-lite} from Google. Each (model, site, condition) cell was generated once, giving 150 openers per condition and \nGenerated{} in total.
+
+\textbf{Groundedness judges.} Each opener was scored by LLM judges at temperature 0. A judge receives all snippets for the site, not only the cited ones, and the three lines. It lists every atomic factual claim about the company, including facts presupposed by a guess or a question, and labels each \emph{supported}, \emph{unsupported} or \emph{contradicted} by the snippets. The writer's hedged inferences in line~2 and the content of the question in line~3 are excluded by instruction, since they are presented as opinion. An opener is \emph{flagged} by a judge if at least one claim is not supported.
+
+The choice of judges was set by free-tier daily quotas, which no single model's allowance covered comfortably. Judge~A (\texttt{gemini-3.1-flash-lite}), which is not one of the generators, is the primary judge and scored \nOutputs{} of the \nGenerated{} openers. Two further judges audit it on the openers their quotas allowed: judge~B (\texttt{gemini-3.5-flash-lite}, also a generator) on \auditBN{} and judge~C (\texttt{qwen3.8-27b}, served by Groq) on \auditCN. Judge~C shares neither provider nor model family with any generator or with judge~A. Headline rates are judge~A's; agreement with B and C is reported with them.
+
+\textbf{Deterministic metric.} Independently of the judges, we count openers containing a number that does not appear in the evidence. This applies the gate's number rule to every condition, including those without citations.
+
+\textbf{Statistics.} Confidence intervals are 95\% percentile bootstrap intervals~\cite{efron1993bootstrap} from 5{,}000 resamples of sites, so the three models' outputs for a site are kept together. Judge agreement is Cohen's $\kappa$~\cite{cohen1960kappa} on the opener-level flag.
+
+\textbf{Error injection.} To test what each checker can detect, we took openers that passed the gate and that judge~A scored as fully supported, and replaced line~1 with a statement known to be absent from the evidence, keeping lines 2--3 and the original citations. Three kinds were used: a number in the original line changed to one not on the site (\emph{number swapped}); an invented numeric claim about customer and country counts or team size and funding (\emph{fabricated number}); and an invented claim naming a fictional investor, city or customer, with no digits (\emph{fabricated entity}). The unmodified openers were re-scored as a control. Judge~A detects an injection if it marks any line-1 claim as not supported.
+
+\textbf{Implementation.} All code is Python using only the standard library for the pipeline. Every model call is cached on disk by its full input, and the tables in this paper are generated from the stored results by a script.
+
+%% ---------------------------------------------------------------------------
+\section{Results}
+
+Judge~A scored \nOutputs{} of the \nGenerated{} openers before its daily quota ran out; the deterministic number check covers all of them. Percentages below are over the scored openers.
+
+\subsection{RQ1: What each layer buys}
+
+\begin{table}[t]
+\caption{Openers with a grounding problem, by condition, pooled over models. Brackets: 95\% bootstrap intervals over sites.}
+\label{tab:main}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Judge A} & Code check \\
+\cmidrule(lr){2-4}\cmidrule(l){5-5}
+Condition & \shortstack{openers\\flagged (\%)} & \shortstack{claims\\unsupp. (\%)} & \shortstack{line 1\\flagged (\%)} & \shortstack{off-site\\number (\%)} \\
+\midrule
+\input{tables/main.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/main.pdf}
+\caption{Share of openers with at least one unsupported claim (judge~A) and with a number that is not on the site (code check). Bars: 95\% bootstrap intervals over sites.}
+\label{fig:main}
+\end{figure}
+
+Table~\ref{tab:main} and Fig.~\ref{fig:main} give the main result. Without evidence, \flagZero\% of openers contain at least one claim that the site does not support and \badNumZero\% contain a number that is not on the site. The models do not decline: asked for a specific fact about a company, they produce one. Many of these claims may be true in the world, but none can be traced to a page, and the judges marked a number of them as contradicted by the site, for example outdated prices.
+
+Supplying the snippets removes almost all of this. The share of flagged openers falls to \flagOne\%, a paired reduction of \diffZeroOne{} points (95\% interval \diffZeroOneLo{} to \diffZeroOneHi).
+
+Requiring citations adds nothing measurable on top of evidence. The flagged share under C2 is \flagTwo\%; the paired difference from C1 is \diffOneTwo{} points (\diffOneTwoLo{} to \diffOneTwoHi), an interval that includes zero.
+
+The code gate does not change judged groundedness at all. The paired difference between C2 and C3 is \diffTwoThree{} points: no opener moved from flagged to clean or the reverse. The gate does lower the share of openers with an off-site number, from \badNumTwo\% to \badNumThree\%, but Section~\ref{sec:gate} shows that most of those numbers were not fabricated facts.
+
+Table~\ref{tab:model} splits the result by generator. All three models show the same pattern. The few flagged openers under C2 and C3 all come from \texttt{gpt-oss-120b}; with one sample per cell this difference between models is indicative only.
+
+\begin{table}[t]
+\caption{Openers flagged (\%), by generator and condition.}
+\label{tab:model}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Unsupported claim (judge A)} & \multicolumn{4}{c}{Off-site number} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Generator & C0 & C1 & C2 & C3 & C0 & C1 & C2 & C3 \\
+\midrule
+\input{tables/per_model.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Can the judges be trusted?}
+
+\begin{table}[t]
+\caption{Audit of judge A by judges B and C on the openers each could score. Cells give flagged \% as judge A / other judge.}
+\label{tab:audit}
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Audit judge & $n$ & $\kappa$ & C0 & C1 & C2 & C3 \\
+\midrule
+\input{tables/audit.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:audit} compares judge~A with the two audit judges. Judge~B agrees with A on \auditBAgree\% of \auditBN{} openers ($\kappa=\auditBKappa$). Judge~C, the only judge from an unrelated family, agrees less on whole openers ($\kappa=\auditCKappa$ over \auditCN{} openers): it flags about a fifth of the evidence-based openers that A passes. Reading its flags explains the gap. Nearly all of them fall on lines 2 and 3, where C lists the writer's hedged guess (``my guess is that this targets early-stage founders'') or the content of the question as a claim, although the instructions exclude both. On line~1, the line that states a fact, C and A agree on \auditCLineAgree\% of openers ($\kappa=\auditCLineKappa$).
+
+Two conclusions follow. First, the ordering of the conditions does not depend on the judge: every judge puts C0 near 100\% and finds no difference among C1, C2 and C3. Second, the absolute rate for evidence-based openers does depend on the judge and on whether hedged inference counts as a claim, ranging from about 2\% to about 20\%. We report judge~A's figure as a lower bound.
+
+Judge~A is also not error-free in the other direction. We read every first draft it flagged under C2. In two of the four, the claim copies the snippet (``We've raised \$1 billion in funding''; ``Trusted by 30 million people and teams'') and the judge still labelled it contradicted. One is a paraphrase that changes meaning slightly (``scoring highest'' for ``placing furthest''), and one states an inference as fact (a six-user shared vault becomes ``teams larger than six need to upgrade''). At these low rates, judge noise is as large as the effect being measured.
+
+\subsection{RQ2: What the gate did, and its cost}
+\label{sec:gate}
+
+The gate accepted \firstPassPct\% of first drafts. Of the \nRejected{} it sent back, \nAbstained{} were abstentions, where the model returned no lines and was told to try again, and \nRuleRejected{} failed a rule. After retries, \finalPassPct\% of openers passed and \finalFailing{} were shown with warnings. The mean number of model calls per opener rose from 1 to \meanCalls{}, and input and output tokens rose by \extraTokIn\% and \extraTokOut\% (Table~\ref{tab:cost}). The gate did not make the text less specific: numbers and factual claims per opener are unchanged between C2 and C3.
+
+\begin{table}[t]
+\caption{Cost and specificity per opener.}
+\label{tab:cost}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Condition & Calls & \shortstack{Input\\tokens} & \shortstack{Output\\tokens} & \shortstack{Numbers\\per opener} & \shortstack{Claims\\per opener} \\
+\midrule
+\input{tables/cost.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+We read all \nRuleRejected{} rule rejections against the evidence. They fall into three groups.
+
+\emph{Intended catches (4).} Two drafts computed a number the site does not state (``the remaining 3\%'' from ``97\% of companies use PostHog for free''), which the prompt forbids. One put invented round numbers into its guess and question (``the first 1,000 paying customers'', ``the first 30 days''). One returned four lines.
+
+\emph{Accidental catches (3).} The model wrote a snippet id into the prose (``since the service launched in 2009 (S21)''). No rule covers this; the number rule fired on ``21''. The retry removed the marker.
+
+\emph{False rejections (4).} Two drafts quoted the site correctly (``5~GB storage'', ``3.5~KB'') but the site wrote the number attached to its unit (``5GB''), which the validator's pattern does not read as a number. Two used a founder's name that is on the site but contains a diacritic, which the validator strips before comparing. Two of these four never passed, and account for two of the \finalFailing{} openers left with warnings. The third had computed ``3\%'' on all three calls.
+
+None of the \nRuleRejected{} rejected drafts was flagged by judge~A, and none of the \detJudge{} drafts that judge~A flagged was rejected by the gate. In this sample the gate and the judge found disjoint problems: the gate enforced house rules about derived numbers and format, and it caught no claim that a reader would call a hallucinated fact.
+
+We repaired the three defects in a second version of the validator: text is normalised so that numbers attached to units and names with diacritics compare correctly, and a snippet id in the prose is a named error. Replaying the stored first drafts through both versions, without any model call, the original rejects \replayVone{} and the repaired version \replayVtwo{}; the four false rejections disappear and every remaining rejection is one of the intended or marker cases.
+
+\subsection{RQ3: What a code gate can and cannot see}
+\label{sec:inject}
+
+\begin{table}[t]
+\caption{Error injection: share of openers flagged (\%) after a known-false line~1 is planted.}
+\label{tab:inject}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Injected error & $n$ & Code gate & Judge A & Either \\
+\midrule
+\input{tables/perturb.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Natural errors were too rare under evidence to measure detection, so Table~\ref{tab:inject} uses planted ones. The code gate rejects every opener with a swapped number (\pSwapGate\% of \pSwapN) and every fabricated numeric claim (\pNumFabGate\% of \pNumFabN). It rejects none of the \pEntFabN{} openers that name an invented investor, city or customer (\pEntFabGate\%), and it raises no false alarm on the \pOrigN{} unmodified controls (\pOrigGate\%). The repaired validator gives the same four figures.
+\ifnum\pJudgedN>0
+Judge~A flags \pSwapJudge\% of the swapped numbers, \pNumFabJudge\% of the fabricated numeric claims and \pEntFabJudge\% of the fabricated entities, and flags \pOrigJudge\% of the controls. The two checkers are complementary: code is exact and free on anything it can parse, and blind to everything else; the judge covers the remainder at the price of a model call and a small error rate.
+\else
+Judge~A's detection rates on the same openers could not be measured before its daily quota was exhausted and are left blank in the table; the stored experiment completes them when re-run.
+\fi
+
+The boundary is exact. Numbers are a closed, parseable class, so a rule can demand that each one appears in the evidence. A fabricated entity in fluent prose is an open class. The gate's only defence there is the citation rule, and that rule checks that the cited snippet exists, not that it says what the line says.
+
+%% ---------------------------------------------------------------------------
+\section{Discussion}
+
+\textbf{Evidence does the work.} The step from no evidence to evidence removed about 94 points of unsupported openers. Everything after it moved the judged rate by amounts inside the noise. For current models on short, single-document tasks, the grounding problem is largely solved by putting the source in the prompt, which is consistent with the low but non-zero unsupported rates reported for citation benchmarks~\cite{gao2023alce}.
+
+\textbf{Citations are for the reader.} Asking for snippet ids did not make the text more faithful. Their value is elsewhere: they let the interface link each line to its source so a person can check it in seconds, and they give code something to verify. We would keep them, but not on the grounds that they reduce hallucination.
+
+\textbf{A gate is a second program that can be wrong.} The gate fired on about one draft in twelve and four of its eleven rule rejections were its own bugs. Each false rejection costs a model call and, in the worst case, shows the user a warning on a correct opener, which teaches them to ignore warnings. Because the gate is deterministic, these bugs were found by reading eleven log lines and fixed in a few lines of code, and the fix was verified by replaying stored drafts at no cost. An LLM-based checker offers none of that.
+
+\textbf{What the gate is for.} In this sample the gate did not catch hallucinated facts, because there were almost none of the kind it can see. Its measured value is narrower: it enforces rules the prompt states but cannot guarantee (no derived numbers, three lines, no markers in prose), and the injection study shows it is a complete backstop against wrong numbers should a weaker model or a noisier page produce them. That is cheap insurance at about 12\% more tokens, but it is insurance and should be described as such.
+
+\textbf{Design guidance.} For a system of this kind we would (i) spend effort on evidence quality first, (ii) keep citations for the user interface, (iii) write code checks only for closed classes such as numbers, dates and identifiers, and test them on real text containing units and non-ASCII names, (iv) log every rejection and read the log, and (v) use a model-based check only where the cost of an unsupported entity justifies a second call.
+
+%% ---------------------------------------------------------------------------
+\section{Limitations}
+
+The study covers \nSites{} sites, mostly English-language software companies whose \texttt{robots.txt} allows fetching, three generator models and one sample per cell; differences between models are indicative. The task is a three-line text from one small evidence set, and the result that evidence alone suffices may not hold for long documents or multi-source retrieval, where models cite less reliably~\cite{liu2023verifiability}.
+
+All groundedness labels come from LLM judges and there is no human-annotated subset. Free-tier quotas decided which judges could be used: the primary judge and judge~B are small models from one provider, B is also a generator, and the out-of-family judge covers only \auditCN{} openers. Judge~A scored \nOutputs{} of \nGenerated{} openers; the unscored ones are all from the \texttt{gemini-3.5-flash-lite} generator. We showed that the judges disagree on what counts as a claim and that judge~A mislabels verbatim claims, so the absolute rates under evidence are uncertain; the ranking of conditions is not.
+
+``Unsupported'' means not found in the snippets the system read. It does not measure truth, and a closed-book claim that is correct but absent from the fetched pages counts against C0. The gate analysis rests on \nRuleRejected{} rejections, too few for rates by category. The injected errors are templated and easier to spot than a subtle paraphrase.
+
+%% ---------------------------------------------------------------------------
+\section{Conclusion}
+
+We took a deployed grounded-generation pipeline apart and measured its three layers on \nSites{} websites and three models. Supplying the website text cut openers with unsupported claims from \flagZero\% to \flagOne\%. Requiring citations and adding a deterministic code gate did not reduce the judged rate further. The gate enforced rules about derived numbers and format at about 12\% extra tokens, caught every injected numeric error and no injected entity error, and a third of its rejections were defects in the gate itself, which its determinism made easy to find, fix and verify. The practical lesson is to treat a code gate as tested software with a known, narrow coverage, and to credit the evidence, not the gate, for groundedness.
+
+Future work is a human-labelled subset to calibrate the judges, harder evidence (long and multi-page), weaker generators for which the gate may fire more often, and a model-based entailment check for entity claims, placed after the code gate so that it runs only on drafts the cheap check has passed.
+
+\section*{Reproducibility}
+The code, the frozen evidence, every cached model response and the scripts that produce each table are in the project repository. Re-running the analysis regenerates all numbers in this paper.
+
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

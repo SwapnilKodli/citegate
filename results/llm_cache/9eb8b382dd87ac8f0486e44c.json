@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Mullvad launched its VPN service in March 2009\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S17\"]}]}", "usage": {"in": 1586, "out": 46, "seconds": 1.318}}

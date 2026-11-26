@@ -1,0 +1,163 @@
+{
+ "domain": "resend.com",
+ "url": "https://resend.com/",
+ "pages_read": [
+  "https://resend.com/",
+  "https://resend.com/about",
+  "https://resend.com/pricing"
+ ],
+ "chars": 2521,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Resend · Email for developers",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S2",
+   "text": "About · Resend",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing · Resend",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S5",
+   "text": "The web has come a long way in the last 10 years, but why is email stuck in the past? It doesn't have to be that way.",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S6",
+   "text": "Start for free and scale up to millions of emails with flexible plans.",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Companies of all sizes trust Resend to deliver their most important emails.",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Building the modern",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S9",
+   "text": "Start for free and scale as you grow.",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "A simple, elegant interface so you can start sending emails in minutes. It fits right into your code with SDKs for your favorite programming languages.",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S11",
+   "text": "The web has come a long way in the last ten years, but why is email stuck in the past?",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S12",
+   "text": "Are you an AI agent? See pricing",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "1 import { Resend } from 'resend' ;",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S14",
+   "text": "It doesn't have to be that way. We want to change that. We want to reimagine email.",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S15",
+   "text": "Domains - $20 / mo",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "3 const resend = new Resend ( 're_xxxxxxxxx' ) ;",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Resend started with an open source project in 2022. We were frustrated by how difficult it was to build modern email templates that worked well across all email clients.",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S18",
+   "text": "Your plan already comes with domains, but if you send from a separate one for each customer or brand, that number runs out quickly. This adds 100 more on top of it. Available on Pro and Scale, and you can add or remove it yourself whenever you need to. On Enterprise, your domain limit is set in your",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "5 ( async function ( ) {",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S20",
+   "text": "As we started to dig deeper, it became clear that this was just the tip of the iceberg. We realized that sending emails that reach the inbox (not the spam folder) was the biggest pain point, so we started to explore something new .",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S21",
+   "text": "Dedicated IPs - $30 / mo",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "6 const { data , error } = await resend . emails . send ( {",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S23",
+   "text": "In 2023, we launched an entire email sending platform and joined Y Combinator's winter batch. We're creating something special here, and we're excited to build it with you.",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S24",
+   "text": "Available to customers exceeding 3,000 emails sent per day on the Scale plan. We take great care to maintain good-standing shared IP's, but for some high-volume senders, you can't leave anything up to chance. We will warmup, monitor, and autoscale it based on your utilization so you can focus on one",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "9 subject : 'Hello World' ,",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S26",
+   "text": "craft, attention to detail, and quality.",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S27",
+   "text": "Single Sign-On - $150 / mo",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "13 if ( error ) {",
+   "url": "https://resend.com/"
+  },
+  {
+   "id": "S29",
+   "text": "From left to right: Zeno Rocha , Bu Kinoshita , and Jonni Lundy",
+   "url": "https://resend.com/about"
+  },
+  {
+   "id": "S30",
+   "text": "Let your team sign in to Resend with your identity provider. Available as an add-on on Scale plans, and included on Enterprise plans.",
+   "url": "https://resend.com/pricing"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company reached the milestone of 1 billion anonymous searches\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S23\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1486, "out": 71, "seconds": 3.987}}

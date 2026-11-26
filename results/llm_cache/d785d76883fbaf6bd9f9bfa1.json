@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "C2", "text": "{\"company\": \"Doist\", \"founder_first_name\": null, \"founder_evidence\": [], \"enough_info\": false, \"lines\": []}", "usage": {"in": 1513, "out": 34, "seconds": 6.305}}

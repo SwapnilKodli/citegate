@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Balsamiq\u2019s free trial lasts 30 days\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S6\",\n        \"S9\",\n        \"S22\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1543, "out": 87, "seconds": 4.806}}

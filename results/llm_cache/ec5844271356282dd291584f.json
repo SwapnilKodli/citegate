@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Paddle charges a 5% + 50\u00a2 fee per transaction\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S24\"]}]}", "usage": {"in": 1369, "out": 47, "seconds": 0.354}}

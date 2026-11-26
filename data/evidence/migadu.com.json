@@ -1,0 +1,163 @@
+{
+ "domain": "migadu.com",
+ "url": "https://migadu.com/",
+ "pages_read": [
+  "https://www.migadu.com/",
+  "https://www.migadu.com/about/",
+  "https://www.migadu.com/pricing/"
+ ],
+ "chars": 3344,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "The Missing Email",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Behind Migadu stands a small bootstrapped, independent Swiss company with great ambitions for the world of email. We are dropouts from large e-commerce and fin-tech businesses with experience in building systems.",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S3",
+   "text": "Try for Free No credit card required.",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S4",
+   "text": "Consolidate all your email addresses and domains at a flat price. Take back your email liberty and give unlimited email addresses to all your projects, clients and family members.",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S5",
+   "text": "In 2014, two of us, Michael Bruderer and Dejan Strbac, started a small Swiss e-commerce project in Zürich. CityPrize.ch as it was called, was our playground. We needed several email addresses on multiple domains for the project and third party email hosting was the obvious solution.",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S6",
+   "text": "Are the prices and limits per mailbox or account?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S7",
+   "text": "Batteries included. No credit card required.",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S8",
+   "text": "However, wherever we looked, everyone was pricing email per address. That made no sense to us. Actual usage did not matter. What would you say if someone priced storage that way - $5 per folder, max folder size 30 GBs ?",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S9",
+   "text": "Why have you raised your prices?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S10",
+   "text": "NEWS : We've redesigned Migadu for you. Read the background story and what it means for you .",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Doesn’t that sound like something you would hear in the 90s? Email pricing is essentially stuck there. Today you fortunately know the zero cost of a folder or directory on a storage so you will not accept such pricing.",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S12",
+   "text": "May I host third party domains on my account?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S13",
+   "text": "Standards Email Hosting",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Why do we accept pricing per email address though, which is nothing more than a folder itself?",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S15",
+   "text": "What kind of support do you provide?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S16",
+   "text": "Our base offer is standards-oriented email hosting with full support for SMTP, IMAP4, POP3 as well webmail. No proprietary protocols or clients, ever.",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Furthermore, for our domains, we paid the registry price to own the full address space. Why do we accept someone selling us single addresses on our own domain?",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S18",
+   "text": "What happened to the free plan?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S19",
+   "text": "Direct Postmasters' Support",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Being cash cows of many BigCos, email services have all the incentives not to change. To defend their positions, BigCos even work together on “standards” ensuring email gets even more complicated. This makes it even more difficult for small providers to boot and compete.",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S21",
+   "text": "What are the features of the Micro plan?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S22",
+   "text": "For all your needs, you get first-hand assistance from real postmasters maintaining the system. We do not outsource our support.",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Offering free services, some of this BigCos have now billions of accounts. If they decide to reject messages from a specific provider, they effectively terminate the provider. The ones who lose there are not just the small providers but also the end users, who are being robbed of alternatives and wi",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S24",
+   "text": "What is the domains limit on the Micro plan?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S25",
+   "text": "Have Unlimited Addresses",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Email powers have shifted towards a few email providers who effectively dictate the rules nowadays, as well deliverability for the rest of us. To add to the injury, the business agendas of these providers are to limit user’s freedoms, use personal data and lock us in on their domains and non-standar",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S27",
+   "text": "Where is the Micro monthly plan?",
+   "url": "https://www.migadu.com/pricing/"
+  },
+  {
+   "id": "S28",
+   "text": "We price email based on actual usage, not address space. It's your domain and all addresses on it are at your disposal at no extra cost.",
+   "url": "https://www.migadu.com/"
+  },
+  {
+   "id": "S29",
+   "text": "They want communication centralization, something that email was built to prevent.",
+   "url": "https://www.migadu.com/about/"
+  },
+  {
+   "id": "S30",
+   "text": "I don’t like giving you my credit card!",
+   "url": "https://www.migadu.com/pricing/"
+  }
+ ]
+}

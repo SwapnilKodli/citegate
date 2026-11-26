@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Your free account includes seven days of Tailscale Premium\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S3\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1394, "out": 69, "seconds": 2.515}}

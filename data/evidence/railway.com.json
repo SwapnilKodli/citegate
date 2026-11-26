@@ -1,0 +1,163 @@
+{
+ "domain": "railway.com",
+ "url": "https://railway.com/",
+ "pages_read": [
+  "https://railway.com/",
+  "https://railway.com/about",
+  "https://railway.com/pricing"
+ ],
+ "chars": 1913,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Railway | The all-in-one intelligent cloud provider",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S2",
+   "text": "About | Railway",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing | Railway",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Railway is a full-stack cloud for deploying web apps, servers, databases, and more with automatic scaling, monitoring, and security.",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Railway is the all-in-one intelligent cloud provider. We're building the cloud computing stack that unburdens you, so you can focus more on what matters to you.",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S6",
+   "text": "Railway only charges you for what your app uses and not a penny more.",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Let agents ship products",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S8",
+   "text": "We're a team of engineers building frontier cloud infrastructure.",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S9",
+   "text": "Pay only for what your app uses, by the second",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "as fast as they write code",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Our mission ...",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S12",
+   "text": "Say goodbye to overprovisioning and optimizing box sizes. Railway only charges you for what your app uses .",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Build, test, deploy, and improve your entire product in one loop, with your agents .",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Is to uncap people's capacity to build ambitious products.",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S15",
+   "text": "Perfect for getting started and deploying small apps on Railway",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Your whole product",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S17",
+   "text": "We believe ...",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S18",
+   "text": "Trial: higher limits and $5 in credits for your first 30 days",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Services, databases, workers, and cron jobs on one canvas. Connect a repo or point your agent at it, and Railway handles config, builds, and previews. Learn more →",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S20",
+   "text": "That ambitious products are made through relentless iteration, and that people and their agents need a cloud built for it.",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S21",
+   "text": "$1 of monthly usage credits, services wake on request",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Craft on a visual canvas that makes your entire stack visible at a glance.",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Meet the train crew",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S24",
+   "text": "Postgres, Redis, MySQL, MongoDB, and more",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Railway reads your code and sets the right settings, automatically.",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S26",
+   "text": "We're a remote team working at the forefront of compute, distributed systems, languages, compilers, and interface design.",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S27",
+   "text": "Up to 1 vCPU / 0.5 GB RAM per service, 0.5 GB volume storage",
+   "url": "https://railway.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Modify settings directly from the canvas. YAML optional.",
+   "url": "https://railway.com/"
+  },
+  {
+   "id": "S29",
+   "text": "We're backed by some of the most amazing investors in the industry",
+   "url": "https://railway.com/about"
+  },
+  {
+   "id": "S30",
+   "text": "For hobbyist developers building side projects",
+   "url": "https://railway.com/pricing"
+  }
+ ]
+}

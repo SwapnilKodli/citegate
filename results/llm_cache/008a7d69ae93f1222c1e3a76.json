@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"97% of companies use PostHog for free\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S6\", \"S9\"]}]}", "usage": {"in": 1320, "out": 46, "seconds": 0.394}}

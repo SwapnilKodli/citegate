@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Every plan includes unlimited users\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S11\"]}, {\"line\": 1, \"claim\": \"Every plan includes unlimited components\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S11\"]}]}", "usage": {"in": 1278, "out": 70, "seconds": 1.009}}

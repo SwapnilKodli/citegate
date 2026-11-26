@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"SourceHut hosts over 12,000 projects\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}, {\"line\": 1, \"claim\": \"SourceHut has more than 2.3 million commits\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1360, "out": 83, "seconds": 0.571}}

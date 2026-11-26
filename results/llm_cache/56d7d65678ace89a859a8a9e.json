@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Healthchecks.io lets you monitor up to 20 cron jobs for free\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S4\", \"S6\", \"S28\"]}]}", "usage": {"in": 1403, "out": 60, "seconds": 0.389}}

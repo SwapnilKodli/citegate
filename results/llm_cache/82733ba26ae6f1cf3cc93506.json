@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"1Password offers a 30-day free trial for Teams\", \"label\": \"CONTRADICTED\", \"snippet_ids\": [\"S6\"]}]}", "usage": {"in": 1253, "out": 46, "seconds": 7.655}}

@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The pricing page allows users to start on the Developer plan forever.\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S6\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1280, "out": 71, "seconds": 0.538}}

@@ -1,0 +1,163 @@
+{
+ "domain": "purelymail.com",
+ "url": "https://purelymail.com/",
+ "pages_read": [
+  "https://purelymail.com/",
+  "https://purelymail.com/about",
+  "https://purelymail.com/pricing"
+ ],
+ "chars": 2066,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Cheap email for everyone | Purelymail",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S2",
+   "text": "About | Purelymail",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing | Purelymail",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Pricing Support News Docs Webmail About",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Purelymail (now by Add Rabbit LLC) is a company with one mission- to provide quality email service at a fair price.",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S6",
+   "text": "$10 a year",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Email, pure and simple.",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S8",
+   "text": "If there's not much more to say, that's because we're busy doing it. In lieu of marketing fluff, please accept this unrelated image of a skyscraper.",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S9",
+   "text": "We offer two pricing options, but the first should work great for most people. It's called simple pricing, and it's very simple: it costs $10 a year.",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Bring your domain and users; we’ll handle the rest. Route incoming mail anywhere and send outgoing messages with confidence, minus the technical bloat.",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Purelymail was created by Scott Johnson, and sold to Add Rabbit LLC in March 2025. Read more about that here.",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S12",
+   "text": "What are the limits?",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Email That Just Works",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Our Privacy Policy & Terms of Service",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S15",
+   "text": "There are no hard limits. Not on users, custom domains, storage, or anything else.",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Retrieve mail with IMAP or POP3. Send mail with SMTP.",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Please email contact@purelymail.com if you have any questions!",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S18",
+   "text": "Okay, what are the soft limits?",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Use routing rules or sieve filters to classify your mail.",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S20",
+   "text": "For support, please visit our support page.",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S21",
+   "text": "If you use significantly more than $10 a year in resources, you may need to switch to advanced pricing. You can use the pricing calculator on the advanced pricing page to estimate your use, but most users will not run into soft limits.",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Use any mail client you want, or use our webmail if you prefer.",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S23",
+   "text": "If all else fails, please try our contact form.",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S24",
+   "text": "What's advanced pricing?",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "See our full features list .",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S26",
+   "text": "If you want to get updates about Purelymail, check out our mailing list.",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S27",
+   "text": "You can find details here . Basically, you pay per resource use, which is often cheaper but more complicated.",
+   "url": "https://purelymail.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "You pay for infrastructure, and you get infrastructure — fast, secure, and boringly reliable.",
+   "url": "https://purelymail.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Pennsylvania entity number 7240402 Mail to: Add Rabbit, LLC https://purelymail.com 502 W 7th St, Suite 100 Erie, PA 16502 US",
+   "url": "https://purelymail.com/about"
+  },
+  {
+   "id": "S30",
+   "text": "Multiple domains and users at no extra charge.",
+   "url": "https://purelymail.com/"
+  }
+ ]
+}

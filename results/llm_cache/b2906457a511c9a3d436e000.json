@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Clerk pricing starts free for up to 50,000 monthly retained users\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S6\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1290, "out": 77, "seconds": 1.613}}

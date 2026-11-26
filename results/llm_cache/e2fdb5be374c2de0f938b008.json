@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The free tier caps at 1000 active users\",\n      \"label\": \"CONTRADICTED\",\n      \"snippet_ids\": [\n        \"S3\",\n        \"S6\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1275, "out": 79, "seconds": 22.319}}

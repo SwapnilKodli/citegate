@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The Black Friday sale offers 50% off annual plans\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S5\",\n        \"S7\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1366, "out": 77, "seconds": 22.473}}

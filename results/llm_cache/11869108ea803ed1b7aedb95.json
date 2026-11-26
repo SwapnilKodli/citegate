@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"The free tier caps content at 1,000 records\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}, {\"line\": 1, \"claim\": \"The free tier allows unlimited content types\", \"label\": \"UNSUPPORTED\", \"snippet_ids\": []}]}", "usage": {"in": 1281, "out": 78, "seconds": 0.589}}

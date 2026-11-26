@@ -1,0 +1,163 @@
+{
+ "domain": "healthchecks.io",
+ "url": "https://healthchecks.io/",
+ "pages_read": [
+  "https://healthchecks.io/",
+  "https://healthchecks.io/about/",
+  "https://healthchecks.io/pricing/"
+ ],
+ "chars": 2571,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Healthchecks.io: Cron Job Monitoring",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S2",
+   "text": "About - Healthchecks.io",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S3",
+   "text": "Plans and Pricing - Healthchecks.io",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S4",
+   "text": "Get instant alerts when your cron jobs, background workers, scheduled tasks don't run on time. Monitor up to 20 cron jobs for free.",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S5",
+   "text": "Healthchecks.io is a simple and effective cron job monitoring service. Founded in Latvia in 2015, hosted on bare metal servers at Hetzner, open source.",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S6",
+   "text": "Monitor 20 cron jobs for free. Affordable plans when you need more.",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S7",
+   "text": "Simple and efficient cron job monitoring. Get instant alerts when your cron jobs, background workers, scheduled tasks don't run on time.",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S8",
+   "text": "Healthchecks.io is an online service for monitoring regularly running tasks such as cron jobs. It uses the Dead man's switch technique: the monitored system must \"check in\" with Healthchecks.io at regular, configurable time intervals. When Healthchecks.io detects a missed check-in, it sends out aler",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S9",
+   "text": "Fully Managed, Worry-Free Cron Job Monitoring Service",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S10",
+   "text": "Simple and Effective Cron Job Monitoring",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S11",
+   "text": "Who Runs This",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S12",
+   "text": "Rated 4.9 on Capterra. Read reviews .",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S13",
+   "text": "We notify you when your nightly backups, weekly reports, cron jobs, and scheduled tasks don't run on time.",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S14",
+   "text": "Healthchecks.io is a product of SIA Monkey See Monkey Do, currently a one-man software and consulting company. The one man is Pēteris Caune, a long time Python developer from Valmiera, Latvia. Mastodon , GitHub .",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S15",
+   "text": "Do you support annual billing?",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S16",
+   "text": "How to monitor any background job:",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S17",
+   "text": "Goals and Values",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S18",
+   "text": "Yes, and you save 20% when paying annually:",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S19",
+   "text": "On Healthchecks.io, generate a unique ping URL for your background job.",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S20",
+   "text": "Do one thing and do it well: alert when something does not happen on time . Focus on clean and quick UIs, reliable APIs, and user happiness. In technology choices, prefer simple and boring.",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S21",
+   "text": "The \"Business\" plan is $192 / year ($16 / month).",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S22",
+   "text": "Update your job to send an HTTP request to the ping URL every time the job runs.",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S23",
+   "text": "Respect the user's time and privacy. Don't send marketing emails. Don't make the \"Close Account\" function hard to find. Don't use any JS-based analytics.",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S24",
+   "text": "The \"Business Plus\" plan is $768 / year ($64 / month).",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S25",
+   "text": "When your job does not ping Healthchecks.io on time, Healthchecks.io alerts you!",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S26",
+   "text": "Monitoring for everyone. Healthchecks.io is free for hobby use, for open source projects, and for non-profits. Healthchecks is free software, and can be self-hosted .",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S27",
+   "text": "What payment methods do you accept?",
+   "url": "https://healthchecks.io/pricing/"
+  },
+  {
+   "id": "S28",
+   "text": "Monitor 20 cron jobs for free . No credit card required.",
+   "url": "https://healthchecks.io/"
+  },
+  {
+   "id": "S29",
+   "text": "Healthchecks.io is an open-source project. The code is on GitHub . It has BSD license and is accepting contributions.",
+   "url": "https://healthchecks.io/about/"
+  },
+  {
+   "id": "S30",
+   "text": "We accept Visa, Master Card, American Express, and PayPal.",
+   "url": "https://healthchecks.io/pricing/"
+  }
+ ]
+}

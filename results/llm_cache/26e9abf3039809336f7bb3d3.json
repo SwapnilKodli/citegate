@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company's Series D round raised $445 million\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S6\",\n        \"S8\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1410, "out": 78, "seconds": 14.351}}

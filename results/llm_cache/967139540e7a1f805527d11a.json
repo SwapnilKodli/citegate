@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "smoke2", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Plans start at $16/editor\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S6\"]}, {\"line\": 1, \"claim\": \"Reviewers are always free\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S6\", \"S15\"]}]}", "usage": {"in": 1501, "out": 80, "seconds": 0.397}}

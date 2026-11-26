@@ -1,0 +1,151 @@
+[gemini:gemini-3.5-flash-lite]  1/50 1password.com          attempts=1 passed=True
+[           gpt-oss-20b]  1/50 1password.com          attempts=1 passed=True
+[          gpt-oss-120b]  1/50 1password.com          attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  2/50 balsamiq.com           attempts=1 passed=True
+[          gpt-oss-120b]  2/50 balsamiq.com           attempts=1 passed=True
+[           gpt-oss-20b]  2/50 balsamiq.com           attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  3/50 baremetrics.com        attempts=1 passed=True
+[           gpt-oss-20b]  3/50 baremetrics.com        attempts=1 passed=True
+[           gpt-oss-20b]  4/50 bitwarden.com          attempts=1 passed=True
+[          gpt-oss-120b]  3/50 baremetrics.com        attempts=1 passed=True
+[          gpt-oss-120b]  4/50 bitwarden.com          attempts=1 passed=True
+[          gpt-oss-120b]  5/50 browserstack.com       attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  4/50 bitwarden.com          attempts=2 passed=True
+[           gpt-oss-20b]  5/50 browserstack.com       attempts=1 passed=True
+[           gpt-oss-20b]  6/50 buttercms.com          attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  5/50 browserstack.com       attempts=1 passed=True
+[          gpt-oss-120b]  6/50 buttercms.com          attempts=1 passed=True
+[          gpt-oss-120b]  7/50 chargebee.com          attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  6/50 buttercms.com          attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  7/50 chargebee.com          attempts=1 passed=True
+[           gpt-oss-20b]  7/50 chargebee.com          attempts=1 passed=True
+[           gpt-oss-20b]  8/50 clerk.com              attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  8/50 clerk.com              attempts=1 passed=True
+[          gpt-oss-120b]  8/50 clerk.com              attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite]  9/50 codeberg.org           attempts=1 passed=True
+[          gpt-oss-120b]  9/50 codeberg.org           attempts=1 passed=True
+[          gpt-oss-120b] 10/50 doist.com              attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 10/50 doist.com              attempts=2 passed=True
+[gemini:gemini-3.5-flash-lite] 11/50 duckduckgo.com         attempts=1 passed=True
+[           gpt-oss-20b]  9/50 codeberg.org           attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 12/50 fly.io                 attempts=1 passed=True
+[          gpt-oss-120b] 11/50 duckduckgo.com         attempts=1 passed=True
+[           gpt-oss-20b] 10/50 doist.com              attempts=1 passed=True
+[          gpt-oss-120b] 12/50 fly.io                 attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 13/50 framer.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 14/50 freshworks.com         attempts=1 passed=True
+[           gpt-oss-20b] 11/50 duckduckgo.com         attempts=1 passed=True
+[           gpt-oss-20b] 12/50 fly.io                 attempts=1 passed=True
+[          gpt-oss-120b] 13/50 framer.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 15/50 ghost.org              attempts=1 passed=True
+[           gpt-oss-20b] 13/50 framer.com             attempts=1 passed=True
+[          gpt-oss-120b] 14/50 freshworks.com         attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 16/50 goatcounter.com        attempts=1 passed=True
+[           gpt-oss-20b] 14/50 freshworks.com         attempts=1 passed=True
+[          gpt-oss-120b] 15/50 ghost.org              attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 17/50 gumroad.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 18/50 healthchecks.io        attempts=3 passed=False
+[gemini:gemini-3.5-flash-lite] 19/50 kagi.com               attempts=1 passed=True
+[          gpt-oss-120b] 16/50 goatcounter.com        attempts=2 passed=True
+[          gpt-oss-120b] 17/50 gumroad.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 20/50 linear.app             attempts=1 passed=True
+[           gpt-oss-20b] 15/50 ghost.org              attempts=1 passed=True
+[           gpt-oss-20b] 16/50 goatcounter.com        attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 21/50 migadu.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 22/50 mullvad.net            attempts=1 passed=True
+[           gpt-oss-20b] 17/50 gumroad.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 23/50 neon.tech              attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 24/50 netlify.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 25/50 oxide.computer         attempts=1 passed=True
+[          gpt-oss-120b] 18/50 healthchecks.io        attempts=2 passed=True
+[          gpt-oss-120b] 19/50 kagi.com               attempts=1 passed=True
+[           gpt-oss-20b] 18/50 healthchecks.io        attempts=1 passed=True
+[          gpt-oss-120b] 20/50 linear.app             attempts=1 passed=True
+[          gpt-oss-120b] 21/50 migadu.com             attempts=1 passed=True
+[           gpt-oss-20b] 19/50 kagi.com               attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 26/50 paddle.com             attempts=1 passed=True
+[           gpt-oss-20b] 20/50 linear.app             attempts=1 passed=True
+[           gpt-oss-20b] 21/50 migadu.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 27/50 plausible.io           attempts=1 passed=True
+[          gpt-oss-120b] 22/50 mullvad.net            attempts=2 passed=True
+[gemini:gemini-3.5-flash-lite] 28/50 posthog.com            attempts=3 passed=False
+[          gpt-oss-120b] 23/50 neon.tech              attempts=2 passed=True
+[           gpt-oss-20b] 22/50 mullvad.net            attempts=1 passed=True
+[           gpt-oss-20b] 23/50 neon.tech              attempts=1 passed=True
+[          gpt-oss-120b] 24/50 netlify.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 29/50 purelymail.com         attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 30/50 pushover.net           attempts=1 passed=True
+[           gpt-oss-20b] 24/50 netlify.com            attempts=1 passed=True
+[           gpt-oss-20b] 25/50 oxide.computer         attempts=1 passed=True
+[           gpt-oss-20b] 26/50 paddle.com             attempts=1 passed=True
+[          gpt-oss-120b] 25/50 oxide.computer         attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 31/50 railway.com            attempts=1 passed=True
+[          gpt-oss-120b] 26/50 paddle.com             attempts=1 passed=True
+[           gpt-oss-20b] 27/50 plausible.io           attempts=2 passed=True
+[          gpt-oss-120b] 27/50 plausible.io           attempts=1 passed=True
+[          gpt-oss-120b] 28/50 posthog.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 32/50 razorpay.com           attempts=1 passed=True
+[           gpt-oss-20b] 28/50 posthog.com            attempts=2 passed=True
+[gemini:gemini-3.5-flash-lite] 33/50 render.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 34/50 resend.com             attempts=1 passed=True
+[           gpt-oss-20b] 29/50 purelymail.com         attempts=1 passed=True
+[           gpt-oss-20b] 30/50 pushover.net           attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 35/50 savvycal.com           attempts=1 passed=True
+[          gpt-oss-120b] 29/50 purelymail.com         attempts=1 passed=True
+[          gpt-oss-120b] 30/50 pushover.net           attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 36/50 sentry.io              attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 37/50 simpleanalytics.com    attempts=1 passed=True
+[           gpt-oss-20b] 31/50 railway.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 38/50 sourcehut.org          attempts=1 passed=True
+[          gpt-oss-120b] 31/50 railway.com            attempts=1 passed=True
+[           gpt-oss-20b] 32/50 razorpay.com           attempts=1 passed=True
+[           gpt-oss-20b] 33/50 render.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 39/50 standardnotes.com      attempts=1 passed=True
+[          gpt-oss-120b] 32/50 razorpay.com           attempts=2 passed=True
+[          gpt-oss-120b] 33/50 render.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 40/50 supabase.com           attempts=1 passed=True
+[           gpt-oss-20b] 34/50 resend.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 41/50 tailscale.com          attempts=1 passed=True
+[           gpt-oss-20b] 35/50 savvycal.com           attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 42/50 tarsnap.com            attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 43/50 todoist.com            attempts=2 passed=True
+[          gpt-oss-120b] 34/50 resend.com             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 44/50 transistor.fm          attempts=1 passed=True
+[          gpt-oss-120b] 35/50 savvycal.com           attempts=1 passed=True
+[           gpt-oss-20b] 36/50 sentry.io              attempts=1 passed=True
+[           gpt-oss-20b] 37/50 simpleanalytics.com    attempts=1 passed=True
+[           gpt-oss-20b] 38/50 sourcehut.org          attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 45/50 tuple.app              attempts=1 passed=True
+[          gpt-oss-120b] 36/50 sentry.io              attempts=2 passed=True
+[gemini:gemini-3.5-flash-lite] 46/50 turso.tech             attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 47/50 usefathom.com          attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 48/50 wildbit.com            attempts=1 passed=True
+[          gpt-oss-120b] 37/50 simpleanalytics.com    attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 49/50 write.as               attempts=1 passed=True
+[          gpt-oss-120b] 38/50 sourcehut.org          attempts=1 passed=True
+[gemini:gemini-3.5-flash-lite] 50/50 zulip.com              attempts=1 passed=True
+[           gpt-oss-20b] 39/50 standardnotes.com      attempts=1 passed=True
+[           gpt-oss-20b] 40/50 supabase.com           attempts=1 passed=True
+[           gpt-oss-20b] 41/50 tailscale.com          attempts=1 passed=True
+[          gpt-oss-120b] 39/50 standardnotes.com      attempts=1 passed=True
+[          gpt-oss-120b] 40/50 supabase.com           attempts=1 passed=True
+[           gpt-oss-20b] 42/50 tarsnap.com            attempts=1 passed=True
+[          gpt-oss-120b] 41/50 tailscale.com          attempts=1 passed=True
+[          gpt-oss-120b] 42/50 tarsnap.com            attempts=1 passed=True
+[           gpt-oss-20b] 43/50 todoist.com            attempts=1 passed=True
+[           gpt-oss-20b] 44/50 transistor.fm          attempts=1 passed=True
+[           gpt-oss-20b] 45/50 tuple.app              attempts=1 passed=True
+[           gpt-oss-20b] 46/50 turso.tech             attempts=1 passed=True
+[          gpt-oss-120b] 43/50 todoist.com            attempts=1 passed=True
+[          gpt-oss-120b] 44/50 transistor.fm          attempts=1 passed=True
+[          gpt-oss-120b] 45/50 tuple.app              attempts=1 passed=True
+[           gpt-oss-20b] 47/50 usefathom.com          attempts=1 passed=True
+[           gpt-oss-20b] 48/50 wildbit.com            attempts=1 passed=True
+[           gpt-oss-20b] 49/50 write.as               attempts=1 passed=True
+[           gpt-oss-20b] 50/50 zulip.com              attempts=1 passed=True
+[          gpt-oss-120b] 46/50 turso.tech             attempts=3 passed=False
+[          gpt-oss-120b] 47/50 usefathom.com          attempts=1 passed=True
+[          gpt-oss-120b] 48/50 wildbit.com            attempts=1 passed=True
+[          gpt-oss-120b] 49/50 write.as               attempts=1 passed=True
+[          gpt-oss-120b] 50/50 zulip.com              attempts=1 passed=True
+wrote 150 records to C:\Users\kodli\Desktop\Swapnil\Clg\LLM\citegate\results\generations.jsonl

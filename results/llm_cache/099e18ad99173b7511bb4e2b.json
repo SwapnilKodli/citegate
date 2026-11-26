@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"More than 22,000 paying subscribers use Plausible\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S14\"]}]}", "usage": {"in": 1550, "out": 46, "seconds": 0.422}}

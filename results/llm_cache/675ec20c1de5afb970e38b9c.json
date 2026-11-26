@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Tuple offers a 90% off for a year for startups\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S23\",\n        \"S26\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1362, "out": 80, "seconds": 1.38}}

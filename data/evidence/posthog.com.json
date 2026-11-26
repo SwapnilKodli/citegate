@@ -1,0 +1,163 @@
+{
+ "domain": "posthog.com",
+ "url": "https://posthog.com/",
+ "pages_read": [
+  "https://posthog.com/",
+  "https://posthog.com/about",
+  "https://posthog.com/pricing"
+ ],
+ "chars": 2114,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "PostHog – Your product’s context layer",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S2",
+   "text": "All about PostHog",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S3",
+   "text": "PostHog pricing – Start free, scale when you need",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S5",
+   "text": "We're here to help make your product self-driving",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S6",
+   "text": "97% of companies use PostHog for free. Generous monthly free tiers on every product, usage-based pricing after that, and no surprise bills.",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Your product's context layer",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Literally every piece of software that a product engineer needs.",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S9",
+   "text": "97% of companies use PostHog for free.",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "PostHog ingests and stores your analytics, errors, replays, and business data so you and your agents can query and act on it.",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S11",
+   "text": "This includes agents and tools for building products, talking to customers, and making sense of all your customer data.",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S12",
+   "text": "One day we’d like your money, but not today. Only add a card if you need more than the free tier limits, advanced features, or want more projects. Your free allowance renews every month. Yes, for everything. Yes, forever.",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Join 500,000+ teams already shipping with PostHog.",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S14",
+   "text": "PostHog is a single platform for people who build things.",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S15",
+   "text": "Get started - free No credit card required",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Set up for free",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S17",
+   "text": "So how did we get here?",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S18",
+   "text": "What you get for free, every month",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "97% of users pay us $0",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S20",
+   "text": "PostHog was hatched in Y Combinator's W20 batch.",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S21",
+   "text": "Resets monthly. Same allowance whether or not you have a card on file.",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Setup wizard installs PostHog for you",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S23",
+   "text": "We launched on Hacker News with our MVP in 2020 – just 4 weeks after we started writing code. The response was overwhelmingly positive.",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S24",
+   "text": "Billed with data warehouse. Free for now.",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Happier in the terminal? Skip the browser:",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Since then, we've grown far beyond analytics – into an entire product & data toolkit – used by 500,000+ teams.",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S27",
+   "text": "Used across any of these products:",
+   "url": "https://posthog.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Illustrative demo: PostHog AI investigates falling paid conversion using Google Ads traffic, PostHog funnels, Stripe payments, and GitHub changes. It finds an extra required field at mobile checkout and recommends testing a shorter checkout. All findings are sample data.",
+   "url": "https://posthog.com/"
+  },
+  {
+   "id": "S29",
+   "text": "But our approach to building PostHog is very different.",
+   "url": "https://posthog.com/about"
+  },
+  {
+   "id": "S30",
+   "text": "Then why would I pay?",
+   "url": "https://posthog.com/pricing"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "domain": "pushover.net",
+ "url": "https://pushover.net/",
+ "pages_read": [
+  "https://pushover.net/",
+  "https://pushover.net/teams",
+  "https://pushover.net/pricing"
+ ],
+ "chars": 4940,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Pushover: Simple Notifications for Android, iPhone, iPad, and Desktop",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S2",
+   "text": "Pushover: Pushover for Teams",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S3",
+   "text": "To use Pushover for yourself or a small group, it's just a $4.99 USD one-time purchase on each platform ( iPhone/iPad , Android , and Desktop ) where you want to receive Pushover notifications. You can try it out free for 30 days by downloading our iPhone/iPad or Android apps, or by using our Deskto",
+   "url": "https://pushover.net/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Latest Pushover News: API usage limit changes coming May 1st",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S5",
+   "text": "Latest Pushover News: Deprecating GitHub Notification Endpoint, Migrating to Webhooks",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S6",
+   "text": "Get Pushover for Android Get Pushover for iPhone/iPad Get Pushover for Desktop",
+   "url": "https://pushover.net/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Pushover makes it easy to get real-time notifications on your Android, iPhone, iPad, and Desktop (Android Wear and Apple Watch, too!)",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S8",
+   "text": "Pushover for Teams is a monthly service option ideal for companies and organizations deploying Pushover to multiple users. Pushover for Teams greatly simplifies the management of your users and their devices, while adding some key new features that make Pushover even more useful.",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S9",
+   "text": "For companies or organizations, our Pushover for Teams service is $5 USD per-user, per-month and comes with extra features like centralized management, priority message queuing, and priority support. Each Pushover for Teams user can use Pushover on all of our supported platforms (Android, iOS, and D",
+   "url": "https://pushover.net/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Powered by Pushover",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S11",
+   "text": "Pushover for Teams is just $5 per user, per month (or $60 per user, per year).",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S12",
+   "text": "All Pushover users can send notifications to their own devices or to any other user's devices through our API , E-mail Gateway , or any Pushover-enabled app or service. Each user can send up to 10,000 messages per month for free . Users needing to send larger amounts of notifications can easily upgr",
+   "url": "https://pushover.net/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "With our Android , iPhone & iPad , and Desktop Browser clients, you can receive unlimited push notifications on all of your devices from dozens of websites, services, and applications that already integrate with Pushover. Just supply your Pushover User Key or your Pushover e-mail address and you'll ",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S14",
+   "text": "Pay only for the number of users you have each billing cycle and cancel any time.",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S15",
+   "text": "Pushover for Teams",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S16",
+   "text": "Get Started with Pushover for Teams",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S17",
+   "text": "Pushover for Teams is a monthly service offering for organizations sending messages to multiple users and includes a number of extra features such as user management and automated onboarding. Pricing is per month, per user, and more information can be found on our Teams page .",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S18",
+   "text": "Centralized User, Group, and Application Management",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S19",
+   "text": "Pushover for Everyone",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S20",
+   "text": "No more having to collect and manage Pushover user keys from all of your users. With Pushover for Teams, your users and their devices are managed from your central dashboard and administrators can easily add new users and terminate service for outgoing users. Groups and applications can be managed b",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S21",
+   "text": "Individuals and organizations not needing our Team features can use Pushover for Android, iOS, and Desktop with no subscription and just a simple one-time in-app purchase on each platform where you need it, after a 30-day free trial .",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S22",
+   "text": "Higher Free Message Limit",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S23",
+   "text": "For developers, system administrators, and everyone with just some technical savvy, our API makes it easy to integrate Pushover into your web app, network monitor, shell script, and anything else you can think of to send notifications to yourself or thousands of users. Pushing messages is as easy as",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S24",
+   "text": "Applications belonging to a team can jointly send 25,000 messages per month for free rather than just 10,000, reducing or eliminating your upgrade costs for higher volume applications.",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S25",
+   "text": "curl -s \\ --form-string \"token=abc123\" \\ --form-string \"user=user123\" \\ --form-string \"message=hello world\" \\ https://api.pushover.net/1/messages.json",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S26",
+   "text": "All Pushover for Teams users are given full use of our Pushover apps for iOS, Android, and Desktop for one flat fee per user. No more having to assign and update licenses to each user as they migrate to new devices.",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S27",
+   "text": "import http.client, urllib conn = http.client.HTTPSConnection(\"api.pushover.net:443\") conn.request(\"POST\", \"/1/messages.json\", urllib.parse.urlencode({ \"token\": \"abc123\", \"user\": \"user123\", \"message\": \"hello world\", }), { \"Content-type\": \"application/x-www-form-urlencoded\" }) conn.getresponse()",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S28",
+   "text": "When adding users to your Team, either individually or bulk uploading a CSV file, users can optionally be e-mailed new credentials or an Instant Login link that will automatically log the user into the Pushover application without needing to enter any passwords.",
+   "url": "https://pushover.net/teams"
+  },
+  {
+   "id": "S29",
+   "text": "require \"net/https\" url = URI.parse(\"https://api.pushover.net/1/messages.json\") req = Net::HTTP::Post.new(url.path) req.set_form_data({ :token => \"abc123\", :user => \"user123\", :message => \"hello world\", }) res = Net::HTTP.new(url.host, url.port) res.use_ssl = true res.verify_mode = OpenSSL::SSL::VER",
+   "url": "https://pushover.net/"
+  },
+  {
+   "id": "S30",
+   "text": "Useful for devices used in public locations, kiosk mode disables access to the settings menu in our apps and can be enabled per-device on any account on the team.",
+   "url": "https://pushover.net/teams"
+  }
+ ]
+}

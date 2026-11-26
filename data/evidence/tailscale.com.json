@@ -1,0 +1,163 @@
+{
+ "domain": "tailscale.com",
+ "url": "https://tailscale.com/",
+ "pages_read": [
+  "https://tailscale.com/",
+  "https://tailscale.com/company",
+  "https://tailscale.com/pricing"
+ ],
+ "chars": 2696,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Tailscale | Secure Connectivity for AI, IoT & Multi-Cloud",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S2",
+   "text": "We're Building the New Internet | About Tailscale",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S3",
+   "text": "Learn about Tailscale pricing and plans. Sign up for a free account and get Tailscale Premium for free for seven days.",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "The connectivity platform for devs, IT, and security teams. Zero Trust identity-based access that deploys in minutes and scales to every resource. Start free.",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Learn about Tailscale as a company and our mission: to remove the overhead and complexity of building a trusted, secure network.",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S6",
+   "text": "Plans that work for engineers, IT, security, and home users.",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "Unified AI governance for AI agents and users.",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Visit us at ReInvent How to find us →",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S9",
+   "text": "For individuals who want to securely connect devices, servers, or software. Access nearly all of Tailscale's offerings and products for free, indefinitely.",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "See how Tailscale fits the systems your team already runs.",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S11",
+   "text": "We’re building the new internet",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S12",
+   "text": "Up to 50 tagged resources to start",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Start with your own devices. Bring the same simplicity to your team.",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S14",
+   "text": "We’re returning to the original vision of the Internet. We want to help everyone create their own secure networks built around people and their connections.",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S15",
+   "text": "Ephemeral resources enable short-lived workloads like CI/CD runners and Kubernetes pods. Premium plan is ideal for heavy usage.",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Help & Support",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Whether you want to connect with your co-workers to share a prototype, the company database to securely access information, or your family members to share files and photos, Tailscale makes networking safe and understandable.",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S18",
+   "text": "Access nearly all of Tailscale’s features",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "© 2026 Tailscale Inc. Tailscale is a registered trademark of Tailscale Inc. | WireGuard is a registered trademark of Jason A. Donenfeld",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S20",
+   "text": "We’re working to remove overhead and complexity from the “long tail” of software and operational problems that people face every day. By making connectivity easier and more secure, we empower teams to build systems that scale, without scaling overhead.",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S21",
+   "text": "For teams adopting the Tailscale platform as a secure connectivity solution and more.",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Maybe don’t put it on the public internet.",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Our guiding principles",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S24",
+   "text": "Everything in Personal, plus",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "A Zero Trust identity-based connectivity platform that replaces your legacy VPN, SASE, and PAM and connects remote teams, multi-cloud environments, CI/CD pipelines, Edge & IoT devices, and AI workloads.",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Real people solving concrete problems",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S27",
+   "text": "Deploy users and groups with SCIM",
+   "url": "https://tailscale.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Remote access for your global team",
+   "url": "https://tailscale.com/"
+  },
+  {
+   "id": "S29",
+   "text": "Decentralization, encryption, and scalability are means to an end, not the ends in themselves. We’re here to solve tech problems for diverse teams in diverse industries, and our team is diverse and empathetic to match.",
+   "url": "https://tailscale.com/company"
+  },
+  {
+   "id": "S30",
+   "text": "Device posture integrations with MDM, EDR, XDR",
+   "url": "https://tailscale.com/pricing"
+  }
+ ]
+}

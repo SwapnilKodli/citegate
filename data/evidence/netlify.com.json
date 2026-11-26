@@ -1,0 +1,163 @@
+{
+ "domain": "netlify.com",
+ "url": "https://netlify.com/",
+ "pages_read": [
+  "https://www.netlify.com/",
+  "https://www.netlify.com/about/",
+  "https://www.netlify.com/pricing/"
+ ],
+ "chars": 1918,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Where apps come to life | Netlify",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S2",
+   "text": "Learn why Netlify is the platform developers love for building highly-performant composable sites, stores and web applications.",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing and Plans | Netlify",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S4",
+   "text": "Start with a prompt, agent, or code. Netlify gives you everything you need to create, share, and run your app at any scale.",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Since 2014, Netlify has helped builders create and deploy web applications. Today, people and agents start over 1 million new projects on Netlify every week. We’re the AI app platform where people and agents work together. From a prompt, code, or files an agent created, you can go from prototype to ",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S6",
+   "text": "Find the right Netlify platform plan to fit your business needs. Our plans include value for developers and enterprise teams alike.",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S7",
+   "text": "Meet the new Netlify, where developers, agents, and now anyone with an idea build together. See what’s new.",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Founded, building for the web ever since",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S9",
+   "text": "Start free. Pay for what your app actually uses.",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S10",
+   "text": "Platform From AI tools or Git to global deployment in seconds. Explore the platform →",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S11",
+   "text": "From the Jamstack to the agent era",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S12",
+   "text": "From your first prototype to the platform your whole company runs on. We don’t train AI models on your code, ever, unless you say so.",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S13",
+   "text": "Go from idea to working app with AI in Netlify.",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Each shift in how the web gets built, Netlify helped make the default.",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S15",
+   "text": "Calculate your cost Full comparison FAQ",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S16",
+   "text": "Not sure where to start? Talk to a Netlify expert.",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S17",
+   "text": "We coined the Jamstack",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S18",
+   "text": "Your own domain, fast and secure",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S19",
+   "text": "Where apps come to life",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S20",
+   "text": "A new architecture for a faster, more secure web, now the default way sites get built.",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S21",
+   "text": "Top up your credits as needed.",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S22",
+   "text": "Go from day 1 to day 100 on one platform",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Serverless for millions",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S24",
+   "text": "$ 9 See pricing in your dashboard / month",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S25",
+   "text": "Y Your team Apps Search or jump to…",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Functions that deploy with your site, with no servers to manage.",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S27",
+   "text": "Your passwords and keys stay private",
+   "url": "https://www.netlify.com/pricing/"
+  },
+  {
+   "id": "S28",
+   "text": "What do you want to build?",
+   "url": "https://www.netlify.com/"
+  },
+  {
+   "id": "S29",
+   "text": "A live URL for every pull request",
+   "url": "https://www.netlify.com/about/"
+  },
+  {
+   "id": "S30",
+   "text": "Look back a day to fix what broke",
+   "url": "https://www.netlify.com/pricing/"
+  }
+ ]
+}

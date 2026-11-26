@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"If your company is less than two years old and has fewer than 50 employees, you get a one-year 90% discount\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S23\", \"S26\"]}]}", "usage": {"in": 1370, "out": 66, "seconds": 6.742}}

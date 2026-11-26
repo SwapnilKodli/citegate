@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.5-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"You built India's First AI Payments Foundation Model\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S13\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1177, "out": 70, "seconds": 4.253}}

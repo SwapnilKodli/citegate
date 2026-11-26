@@ -1,0 +1,163 @@
+{
+ "domain": "simpleanalytics.com",
+ "url": "https://simpleanalytics.com/",
+ "pages_read": [
+  "https://www.simpleanalytics.com/",
+  "https://www.simpleanalytics.com/about",
+  "https://www.simpleanalytics.com/pricing"
+ ],
+ "chars": 2885,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Run Simple Analytics alongside GA4 to compare observed website traffic. Book a demo to plan a free 30-day proof of concept.",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S2",
+   "text": "About Simple Analytics",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing - Simple Analytics",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "We don't do Black Friday. Don't buy us if you need a discount. Just a fair price for everyone.",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Simple Analytics is privacy-first web analytics from Amsterdam: no cookies, no personal data. Founded in 2018, independent, self-funded, run by a team of three.",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S6",
+   "text": "Explore self-serve pricing or book a demo to plan a free 30-day proof of concept alongside GA4.",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "See the traffic Google Analytics misses",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S8",
+   "text": "A small team with a big mission",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S9",
+   "text": "Choose the setup that fits how your team uses analytics",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "Run Simple Analytics alongside GA4 to measure website traffic when visitors reject consent.",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Simple Analytics is a privacy-first web analytics tool that shows website owners and marketing teams their pageviews, referrers, campaigns and events, without cookies or personal data.",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S12",
+   "text": "Simple, privacy-friendly analytics",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Book a demo View live dashboard",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S14",
+   "text": "We're a three-person team based in the Netherlands, building privacy-first analytics for the web. Independent, self-funded, and driven by the belief that you don't need personal data to understand your audience.",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S15",
+   "text": "A simple dashboard to understand your website traffic",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Illustrative comparison. Actual differences depend on your setup.",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S17",
+   "text": "From privacy concern to product",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S18",
+   "text": "See your website traffic in seconds",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "GA4 can use persistent identifiers. Simple Analytics calculates session starts without creating visitor identities.",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Simple Analytics started in September 2018 when Adriaan, a developer from the Netherlands, grew frustrated with the state of web analytics. Every tool on the market demanded personal data from visitors - cookies, IP addresses, fingerprints - just to show page view counts.",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S21",
+   "text": "No cookies, no consent banners, no personal data",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Where GA4 loses visibility",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S23",
+   "text": "He built the first version of Simple Analytics as a one-person project: a lightweight script that gives website owners the insights they need without tracking individuals. No cookie banners required.",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S24",
+   "text": "Includes 1 user +$20/mo per extra user",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "When analytics consent is denied, Basic Consent Mode blocks Google tags. Advanced Consent Mode can send cookieless pings. Eligible properties can use behavioral modeling for users and sessions in supported reports.",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S26",
+   "text": "In 2022, Iron joined as co-founder to lead marketing and growth. Alex came on board to strengthen the engineering side. Together, the three of us are building the analytics tool we always wished existed - fast, simple, and private by default.",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S27",
+   "text": "1 month history The Free plan keeps the latest month of analytics data in your dashboard. Badge required",
+   "url": "https://www.simpleanalytics.com/pricing"
+  },
+  {
+   "id": "S28",
+   "text": "Measure traffic without relying on Consent Mode modeling. Simple Analytics gives you an independent, observed dataset to compare with GA4, even when visitors reject consent.",
+   "url": "https://www.simpleanalytics.com/"
+  },
+  {
+   "id": "S29",
+   "text": "No cookies, no personal data, no fingerprinting. Ever.",
+   "url": "https://www.simpleanalytics.com/about"
+  },
+  {
+   "id": "S30",
+   "text": "Run Simple Analytics",
+   "url": "https://www.simpleanalytics.com/pricing"
+  }
+ ]
+}

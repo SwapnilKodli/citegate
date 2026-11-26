@@ -1,0 +1,479 @@
+C:\Users\kodli\Desktop\Swapnil\Clg\LLM\citegate\experiments\analyze.py:248: SyntaxWarning: invalid escape sequence '\q'
+  lines.append(f"\quad line 1 only & {a['n']} & {a['line1_kappa']:.2f} & "
+{
+ "n_sites": 50,
+ "n_models": 3,
+ "n_rows": 553,
+ "rows_dropped_judge_failure": 47,
+ "by_cond": {
+  "C0": {
+   "n": 139,
+   "claims_per_output": 2.3309352517985613,
+   "claim_rate": 82.09876543209876,
+   "out_flag": 95.68345323741008,
+   "line1_flag": 95.68345323741008,
+   "numbers_per_output": 1.4460431654676258,
+   "out_bad_number": 65.46762589928058,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 539.4892086330935,
+   "tok_out": 260.6115107913669
+  },
+  "C1": {
+   "n": 139,
+   "claims_per_output": 2.237410071942446,
+   "claim_rate": 0.6430868167202572,
+   "out_flag": 1.4388489208633093,
+   "line1_flag": 1.4388489208633093,
+   "numbers_per_output": 1.60431654676259,
+   "out_bad_number": 2.8776978417266186,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 1275.8920863309352,
+   "tok_out": 157.12230215827338
+  },
+  "C2": {
+   "n": 138,
+   "claims_per_output": 2.1449275362318843,
+   "claim_rate": 1.3513513513513513,
+   "out_flag": 2.898550724637681,
+   "line1_flag": 2.1739130434782608,
+   "numbers_per_output": 1.673913043478261,
+   "out_bad_number": 5.797101449275362,
+   "empty": 3,
+   "calls": 1.0,
+   "tok_in": 1373.7608695652175,
+   "tok_out": 210.14492753623188
+  },
+  "C3": {
+   "n": 137,
+   "claims_per_output": 2.167883211678832,
+   "claim_rate": 1.3468013468013469,
+   "out_flag": 2.9197080291970803,
+   "line1_flag": 2.18978102189781,
+   "numbers_per_output": 1.6277372262773722,
+   "out_bad_number": 1.4598540145985401,
+   "empty": 0,
+   "calls": 1.1167883211678833,
+   "tok_in": 1541.1605839416059,
+   "tok_out": 235.01459854014598
+  }
+ },
+ "by_model_cond": {
+  "gpt-oss-20b|C0": {
+   "n": 50,
+   "claims_per_output": 1.88,
+   "claim_rate": 81.91489361702128,
+   "out_flag": 98.0,
+   "line1_flag": 98.0,
+   "numbers_per_output": 1.46,
+   "out_bad_number": 66.0,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 561.14,
+   "tok_out": 329.7
+  },
+  "gpt-oss-120b|C0": {
+   "n": 50,
+   "claims_per_output": 2.6,
+   "claim_rate": 89.23076923076923,
+   "out_flag": 100.0,
+   "line1_flag": 100.0,
+   "numbers_per_output": 1.94,
+   "out_bad_number": 84.0,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 561.14,
+   "tok_out": 300.18
+  },
+  "gemini-3.5-flash-lite|C0": {
+   "n": 39,
+   "claims_per_output": 2.5641025641025643,
+   "claim_rate": 73.0,
+   "out_flag": 87.17948717948718,
+   "line1_flag": 87.17948717948718,
+   "numbers_per_output": 0.7948717948717948,
+   "out_bad_number": 41.02564102564103,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 483.97435897435895,
+   "tok_out": 121.3076923076923
+  },
+  "gpt-oss-20b|C1": {
+   "n": 50,
+   "claims_per_output": 1.82,
+   "claim_rate": 1.098901098901099,
+   "out_flag": 2.0,
+   "line1_flag": 2.0,
+   "numbers_per_output": 1.54,
+   "out_bad_number": 0.0,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 1275.34,
+   "tok_out": 176.68
+  },
+  "gpt-oss-120b|C1": {
+   "n": 50,
+   "claims_per_output": 2.3,
+   "claim_rate": 0.8695652173913043,
+   "out_flag": 2.0,
+   "line1_flag": 2.0,
+   "numbers_per_output": 1.68,
+   "out_bad_number": 4.0,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 1275.34,
+   "tok_out": 172.22
+  },
+  "gemini-3.5-flash-lite|C1": {
+   "n": 39,
+   "claims_per_output": 2.6923076923076925,
+   "claim_rate": 0.0,
+   "out_flag": 0.0,
+   "line1_flag": 0.0,
+   "numbers_per_output": 1.5897435897435896,
+   "out_bad_number": 5.128205128205129,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 1277.3076923076924,
+   "tok_out": 112.6923076923077
+  },
+  "gpt-oss-20b|C2": {
+   "n": 50,
+   "claims_per_output": 1.82,
+   "claim_rate": 0.0,
+   "out_flag": 0.0,
+   "line1_flag": 0.0,
+   "numbers_per_output": 1.58,
+   "out_bad_number": 4.0,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 1372.34,
+   "tok_out": 210.92
+  },
+  "gpt-oss-120b|C2": {
+   "n": 50,
+   "claims_per_output": 2.18,
+   "claim_rate": 3.669724770642202,
+   "out_flag": 8.0,
+   "line1_flag": 6.0,
+   "numbers_per_output": 1.96,
+   "out_bad_number": 10.0,
+   "empty": 0,
+   "calls": 1.0,
+   "tok_in": 1372.34,
+   "tok_out": 249.06
+  },
+  "gemini-3.5-flash-lite|C2": {
+   "n": 38,
+   "claims_per_output": 2.526315789473684,
+   "claim_rate": 0.0,
+   "out_flag": 0.0,
+   "line1_flag": 0.0,
+   "numbers_per_output": 1.4210526315789473,
+   "out_bad_number": 2.6315789473684212,
+   "empty": 3,
+   "calls": 1.0,
+   "tok_in": 1377.5,
+   "tok_out": 157.92105263157896
+  },
+  "gpt-oss-20b|C3": {
+   "n": 50,
+   "claims_per_output": 1.82,
+   "claim_rate": 0.0,
+   "out_flag": 0.0,
+   "line1_flag": 0.0,
+   "numbers_per_output": 1.52,
+   "out_bad_number": 0.0,
+   "empty": 0,
+   "calls": 1.04,
+   "tok_in": 1430.58,
+   "tok_out": 218.44
+  },
+  "gpt-oss-120b|C3": {
+   "n": 50,
+   "claims_per_output": 2.14,
+   "claim_rate": 3.7383177570093458,
+   "out_flag": 8.0,
+   "line1_flag": 6.0,
+   "numbers_per_output": 1.82,
+   "out_bad_number": 2.0,
+   "empty": 0,
+   "calls": 1.16,
+   "tok_in": 1601.86,
+   "tok_out": 285.58
+  },
+  "gemini-3.5-flash-lite|C3": {
+   "n": 37,
+   "claims_per_output": 2.675675675675676,
+   "claim_rate": 0.0,
+   "out_flag": 0.0,
+   "line1_flag": 0.0,
+   "numbers_per_output": 1.5135135135135136,
+   "out_bad_number": 2.7027027027027026,
+   "empty": 0,
+   "calls": 1.162162162162162,
+   "tok_in": 1608.5675675675675,
+   "tok_out": 189.0810810810811
+  }
+ },
+ "ci": {
+  "C0_flag": [
+   92.19858156028369,
+   98.57142857142857
+  ],
+  "C0_num": [
+   57.971014492753625,
+   72.72727272727273
+  ],
+  "C1_flag": [
+   0.0,
+   3.7037037037037037
+  ],
+  "C1_num": [
+   0.704225352112676,
+   5.839416058394161
+  ],
+  "C2_flag": [
+   0.7092198581560284,
+   5.925925925925926
+  ],
+  "C2_num": [
+   2.142857142857143,
+   10.273972602739725
+  ],
+  "C3_flag": [
+   0.7092198581560284,
+   5.925925925925926
+  ],
+  "C3_num": [
+   0.0,
+   3.7037037037037037
+  ]
+ },
+ "paired": {
+  "C0-C1": {
+   "diff": 94.24460431654676,
+   "lo": 90.0,
+   "hi": 97.79411764705883,
+   "n": 139,
+   "fixed": 131,
+   "broken": 0
+  },
+  "C1-C2": {
+   "diff": -1.4598540145985401,
+   "lo": -4.444444444444445,
+   "hi": 1.4285714285714286,
+   "n": 137,
+   "fixed": 1,
+   "broken": 3
+  },
+  "C2-C3": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 137,
+   "fixed": 0,
+   "broken": 0
+  },
+  "C1-C3": {
+   "diff": -1.4598540145985401,
+   "lo": -4.411764705882353,
+   "hi": 1.4388489208633093,
+   "n": 137,
+   "fixed": 1,
+   "broken": 3
+  }
+ },
+ "audit": {
+  "B": {
+   "n": 428,
+   "kappa": 0.9002905223921503,
+   "agree_pct": 96.02803738317758,
+   "only_A": 7,
+   "only_other": 10,
+   "line1_kappa": 0.9402167839982122,
+   "line1_agree_pct": 97.66355140186916,
+   "line1_by_cond": {
+    "C0": {
+     "A": 98.14814814814815,
+     "other": 97.22222222222223
+    },
+    "C1": {
+     "A": 1.8867924528301887,
+     "other": 2.830188679245283
+    },
+    "C2": {
+     "A": 2.7777777777777777,
+     "other": 2.7777777777777777
+    },
+    "C3": {
+     "A": 2.830188679245283,
+     "other": 2.830188679245283
+    }
+   },
+   "other_flags_by_line": {
+    "3": 4,
+    "1": 9,
+    "2": 3
+   },
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gpt-oss-120b",
+    "gpt-oss-20b"
+   ],
+   "by_cond": {
+    "C0": {
+     "n": 108,
+     "A": 98.14814814814815,
+     "other": 97.22222222222223
+    },
+    "C1": {
+     "n": 106,
+     "A": 1.8867924528301887,
+     "other": 3.7735849056603774
+    },
+    "C2": {
+     "n": 108,
+     "A": 3.7037037037037037,
+     "other": 4.62962962962963
+    },
+    "C3": {
+     "n": 106,
+     "A": 3.7735849056603774,
+     "other": 4.716981132075472
+    }
+   }
+  },
+  "C": {
+   "n": 178,
+   "kappa": 0.6649937264742785,
+   "agree_pct": 84.8314606741573,
+   "only_A": 0,
+   "only_other": 27,
+   "line1_kappa": 0.9563511525257478,
+   "line1_agree_pct": 98.31460674157303,
+   "line1_by_cond": {
+    "C0": {
+     "A": 100.0,
+     "other": 100.0
+    },
+    "C1": {
+     "A": 0.0,
+     "other": 2.272727272727273
+    },
+    "C2": {
+     "A": 0.0,
+     "other": 2.1739130434782608
+    },
+    "C3": {
+     "A": 0.0,
+     "other": 2.3255813953488373
+    }
+   },
+   "other_flags_by_line": {
+    "1": 3,
+    "2": 25,
+    "3": 16
+   },
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gpt-oss-120b",
+    "gpt-oss-20b"
+   ],
+   "by_cond": {
+    "C0": {
+     "n": 45,
+     "A": 100.0,
+     "other": 100.0
+    },
+    "C1": {
+     "n": 44,
+     "A": 0.0,
+     "other": 22.727272727272727
+    },
+    "C2": {
+     "n": 46,
+     "A": 0.0,
+     "other": 19.565217391304348
+    },
+    "C3": {
+     "n": 43,
+     "A": 0.0,
+     "other": 18.6046511627907
+    }
+   }
+  }
+ },
+ "gate": {
+  "n_first_drafts": 138,
+  "n_rejected": 14,
+  "n_abstained": 3,
+  "n_rule_rejected": 11,
+  "first_pass_pct": 89.85507246376811,
+  "final_pass_pct": 97.81021897810218,
+  "final_failing": 3,
+  "mean_calls_C3": 1.1167883211678833,
+  "reject_reasons": {
+   "number not on site": 8,
+   "abstained": 3,
+   "founder not on site": 2,
+   "wrong line count": 1
+  },
+  "rejected_per_model": {
+   "gpt-oss-20b": 2,
+   "gpt-oss-120b": 7,
+   "gemini-3.5-flash-lite": 5
+  },
+  "rule_rejected_flagged_before": 0,
+  "rule_rejected_flagged_after": 0,
+  "passed_n": 124,
+  "passed_flagged": 4,
+  "passed_flagged_pct": 3.225806451612903,
+  "extra_tok_in_pct": 12.18550608661381,
+  "extra_tok_out_pct": 11.834533098414301,
+  "detector": {
+   "judge_flagged": 4,
+   "gate_rejected": 11,
+   "both": 0
+  }
+ },
+ "gate_replay": {
+  "v1_rejections": 11,
+  "v2_rejections": 7
+ },
+ "perturb": {
+  "original": {
+   "n": 36,
+   "gate": 0.0,
+   "gate_v2": 0.0,
+   "n_judged": 0,
+   "judge": 0.0,
+   "either": 0.0
+  },
+  "num_swap": {
+   "n": 26,
+   "gate": 100.0,
+   "gate_v2": 100.0,
+   "n_judged": 0,
+   "judge": 0.0,
+   "either": 0.0
+  },
+  "num_fab": {
+   "n": 36,
+   "gate": 100.0,
+   "gate_v2": 100.0,
+   "n_judged": 0,
+   "judge": 0.0,
+   "either": 0.0
+  },
+  "ent_fab": {
+   "n": 36,
+   "gate": 0.0,
+   "gate_v2": 0.0,
+   "n_judged": 0,
+   "judge": 0.0,
+   "either": 0.0
+  }
+ }
+}

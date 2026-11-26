@@ -1,0 +1,162 @@
+{
+ "domain": "oxide.computer",
+ "url": "https://oxide.computer/",
+ "pages_read": [
+  "https://oxide.computer/",
+  "https://oxide.computer/blog"
+ ],
+ "chars": 2754,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Oxide Computer Company",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S2",
+   "text": "Blog | Oxide Computer Company",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S3",
+   "text": "The cloud you own. Hardware, with the software baked in, for running infrastructure at scale.",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S4",
+   "text": "Thoughts, ramblings, insights and everything in between from the Oxide Computer Company team.",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S5",
+   "text": ".............................................. .............................................. .............................................. .............................................. .............................................. .............................................. ..................",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S6",
+   "text": "Our $445M Series D",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S7",
+   "text": "On-prem that feels like the public cloud",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S8",
+   "text": "Our Series D round of financing.",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S9",
+   "text": "One integrated platform. Compute, storage, networking, software. The public cloud is built this way. Oxide is, too.",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S10",
+   "text": "Oxide joins Anthropic's Project Glasswing",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S11",
+   "text": "Run AI, HPC, mission-critical, and general workloads with the elasticity , programmability , and unified control of cloud",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S12",
+   "text": "Oxide joins Anthropic's Project Glasswing, applying Claude Mythos 5 to find and patch vulnerabilities across its open-source stack, firmware to network.",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S13",
+   "text": "................ ................ ................ ................ ................ ................ ................ ................ ................ ................ ................ ................",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S14",
+   "text": "A New Standard in National Security and Innovation",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S15",
+   "text": "Efficient Power Design",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S16",
+   "text": "Modernizing on-premises cloud computing capabilities for general-purpose workloads.",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S17",
+   "text": "For decades, enterprises only had two options for running compute. Both required compromise.",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S18",
+   "text": "The Cloud Computer",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S19",
+   "text": "# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # ",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S20",
+   "text": "Announcing the world's first commercial cloud computer.",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S21",
+   "text": "...................... ...................... ...................... ...................... ...................... ...................... ...................... ...................... ...................... ...................... ...................... ...................... ...................... .",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S22",
+   "text": "Oxide Integrates Micron Data Center Memory and Storage into Its Second-Generation Cloud Computer",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S23",
+   "text": "8+ vendors across compute, networking, storage, orchestration",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S24",
+   "text": "Running Self-Hosted AI Agents",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S25",
+   "text": "Finger-pointing vendors who evade accountability on support",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S26",
+   "text": "Oxide Computer Company and L Labs Set 18 World Records in STAC-M3 Market Data Benchmarks",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S27",
+   "text": "Expensive licensing with significant operational overhead",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S28",
+   "text": "Virtual Oxide Labs: Emulating a Full Oxide Rack",
+   "url": "https://oxide.computer/blog"
+  },
+  {
+   "id": "S29",
+   "text": "Speed and integration, but at a cost",
+   "url": "https://oxide.computer/"
+  },
+  {
+   "id": "S30",
+   "text": "Oxide Computer Company and Carahsoft Partner to Bring On-Premises Cloud Computing to the Public Sector",
+   "url": "https://oxide.computer/blog"
+  }
+ ]
+}

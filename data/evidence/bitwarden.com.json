@@ -1,0 +1,163 @@
+{
+ "domain": "bitwarden.com",
+ "url": "https://bitwarden.com/",
+ "pages_read": [
+  "https://bitwarden.com/",
+  "https://bitwarden.com/about/",
+  "https://bitwarden.com/pricing/"
+ ],
+ "chars": 2537,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Best Password Manager for Business, Enterprise & Personal | Bitwarden | Bitwarden",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S2",
+   "text": "About Us | Bitwarden",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S3",
+   "text": "Bitwarden Password Manager Pricing & Plans | Bitwarden",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S4",
+   "text": "Bitwarden is the trusted, open source password manager for individuals, teams, and enterprises. Securely store, share, and manage passwords, passkeys, and secrets. Free to start.",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S5",
+   "text": "Learn more about Bitwarden, including the company mission, values, and the management team supporting the password management platform.",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S6",
+   "text": "Check out the Bitwarden Password Manager pricing and sign up for a Free Trial to get access to all the great features that will help secure your digital life.",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S7",
+   "text": "NEW! Protect privileged credentials with time-bound credential leasing, automated password rotation, and access rules: Learn how >",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S8",
+   "text": "Make your online experience safer, faster, and more enjoyable",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S9",
+   "text": "Choose the plan that fits your needs",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S10",
+   "text": "Get Started Free Talk to Sales Log In",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S11",
+   "text": "Millions of users around the world, including many of the world’s largest organizations, trust Bitwarden to protect their online information using a transparent, open source approach to password management.",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S12",
+   "text": "Core features included in every Bitwarden account:",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S13",
+   "text": "Get secure sharing and event logs",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S14",
+   "text": "Securing the global community with open source transparency",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S15",
+   "text": "Security and protection",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S16",
+   "text": " Help and Resources |  Community",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S17",
+   "text": "Open source software sets Bitwarden apart as the solution trusted by businesses and individuals to manage their online information easily and securely.",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S18",
+   "text": "Access and Sharing",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S19",
+   "text": "A shared vault for six users",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S20",
+   "text": "Robust security standards protect critical data with end-to-end encryption and enable secure information sharing for safer online collaboration and increased productivity.",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S21",
+   "text": "Compare individual plans and features",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S22",
+   "text": "Passkey management and unlock with biometrics",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S23",
+   "text": "Who we are and how to join the Bitwarden mission",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S24",
+   "text": "Enjoy all the premium features for",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S25",
+   "text": "Get Premium Protection Never worry about your passwords again.",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S26",
+   "text": "Bitwarden envisions a world where no one gets hacked, and we recognize this is only possible by working together. The global Bitwarden community shapes our mission to empower individuals, teams, and organizations to safely manage their sensitive information online.",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S27",
+   "text": "Fully functional password manager to store all your passwords across all your devices.",
+   "url": "https://bitwarden.com/pricing/"
+  },
+  {
+   "id": "S28",
+   "text": "Get Started Free Get Started Free Talk to Sales Talk to Sales Log In Log In",
+   "url": "https://bitwarden.com/"
+  },
+  {
+   "id": "S29",
+   "text": "With responsibility, innovation, and transparency at the core of our company values, we strive for excellence by delivering security solutions that anyone can use and everyone can trust.",
+   "url": "https://bitwarden.com/about/"
+  },
+  {
+   "id": "S30",
+   "text": "Sharing vault items with other users",
+   "url": "https://bitwarden.com/pricing/"
+  }
+ ]
+}

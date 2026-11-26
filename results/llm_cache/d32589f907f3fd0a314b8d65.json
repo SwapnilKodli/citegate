@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"All users who host projects on SourceHut are expected to pay according to their means.\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S5\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1401, "out": 76, "seconds": 1.512}}

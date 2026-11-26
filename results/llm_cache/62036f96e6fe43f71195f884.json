@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Mullvad launched its VPN service in March 2009\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S17\"]}]}", "usage": {"in": 1561, "out": 51, "seconds": 0.46}}

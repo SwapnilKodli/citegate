@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "tag": "judge", "text": "{\"claims\": [{\"line\": 1, \"claim\": \"Render has raised $258M\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S20\"]}, {\"line\": 1, \"claim\": \"Render raised the funds from world-class investors\", \"label\": \"SUPPORTED\", \"snippet_ids\": [\"S20\"]}]}", "usage": {"in": 1319, "out": 81, "seconds": 21.705}}

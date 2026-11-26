@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3.1-flash-lite", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"The company's pricing page lists plans starting at $12.50 a month\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S3\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1257, "out": 77, "seconds": 24.8}}

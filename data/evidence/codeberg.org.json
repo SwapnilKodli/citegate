@@ -1,0 +1,101 @@
+{
+ "domain": "codeberg.org",
+ "url": "https://codeberg.org/",
+ "pages_read": [
+  "https://codeberg.org/"
+ ],
+ "chars": 1977,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Codeberg is a non-profit community-led organization that aims to help free and open source projects prosper by giving them a safe and friendly home.",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S2",
+   "text": "Codeberg has changed its Terms of Use. View complete changes .",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S3",
+   "text": "LLM-generated content is being restricted. View change or read the blog post",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S4",
+   "text": "Cryptocurrency projects are no longer allowed. View change",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S5",
+   "text": "Software development, but free!",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S6",
+   "text": "Codeberg is a non-profit, community-led effort that provides services to free and open-source projects , such as Git hosting (using Forgejo ), Pages , CI/CD, and a Weblate instance .",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S7",
+   "text": "Codeberg is maintained by the non-profit organization Codeberg e.V. , based in Berlin, Germany . For us, supporting the commons comes first .",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S8",
+   "text": "Its future is in the hands of its users. You can help too!",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S9",
+   "text": "We are more than just Git hosting: Our community is comprised of like-minded developers, artists, academics, hobbyists, and professionals.",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S10",
+   "text": "We celebrate free culture, openness, and creativity.",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S11",
+   "text": "No tracking. No third-party cookies. No profiteering. Everything runs on servers that we control. We will not sell your data.",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S12",
+   "text": "Hosted in Europe, we welcome the world.",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S13",
+   "text": "Your support helps us grow!",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S14",
+   "text": "Our independence is reinforced by our non-profit structure. Help us achieve our mission by joining Codeberg e.V. as a supporting or active member with full voting rights!",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S15",
+   "text": "Maintaining and improving our systems and software is not cheap . We don't charge users money, so we rely on donations instead: These are fully optional , but very appreciated.",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S16",
+   "text": "By contributing to Codeberg, not only can you improve your own experience , but that of tens of thousands as well ! We are always on the lookout for new contributors!",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S17",
+   "text": "Mastodon | Matrix Space (Web link)",
+   "url": "https://codeberg.org/"
+  },
+  {
+   "id": "S18",
+   "text": "Bahasa Indonesia Dansk Deutsch English Español Esperanto Filipino Français Italiano Latviešu Magyar nyelv Nederlands Plattdüütsch Polski Português de Portugal Português do Brasil Slovenščina Suomi Svenska Türkçe Čeština Ελληνικά Български Русский Українська فارسی 日本語 简体中文 繁體中文（台灣） 繁體中文（香港） 한국어",
+   "url": "https://codeberg.org/"
+  }
+ ]
+}

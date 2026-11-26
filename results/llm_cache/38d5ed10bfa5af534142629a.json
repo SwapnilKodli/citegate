@@ -1,0 +1,1 @@
+{"model": "gemini:gemini-3-flash-preview", "tag": "judge", "text": "{\n  \"claims\": [\n    {\n      \"line\": 1,\n      \"claim\": \"Bitwarden offers a shared vault for six users.\",\n      \"label\": \"SUPPORTED\",\n      \"snippet_ids\": [\n        \"S19\"\n      ]\n    }\n  ]\n}", "usage": {"in": 1307, "out": 1358, "seconds": 7.637}}

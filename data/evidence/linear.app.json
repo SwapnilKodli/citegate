@@ -1,0 +1,163 @@
+{
+ "domain": "linear.app",
+ "url": "https://linear.app/",
+ "pages_read": [
+  "https://linear.app/",
+  "https://linear.app/about",
+  "https://linear.app/pricing"
+ ],
+ "chars": 2170,
+ "fetched": "2026-11-26",
+ "evidence": [
+  {
+   "id": "S1",
+   "text": "Linear – The system for product development",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S2",
+   "text": "About – Linear",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S3",
+   "text": "Pricing – Linear",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S4",
+   "text": "Purpose-built for planning and building products with AI agents.",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S5",
+   "text": "We’re bringing magic back to software.",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S6",
+   "text": "Use Linear for free with your whole team. Upgrade to enable unlimited issues, enhanced security controls, and additional features.",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S7",
+   "text": "The product development system for teams and agents The product development",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S8",
+   "text": "Building tools for the next",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S9",
+   "text": "$10 per user/month $10 per user/month",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S10",
+   "text": "system for teams and agents The product development system for teams and agents",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S11",
+   "text": "AI is fundamentally changing how products get built. We are shaping what comes next.",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S12",
+   "text": "$16 per user/month $16 per user/month",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S13",
+   "text": "Purpose-built for planning and building products. Designed for the AI era.",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S14",
+   "text": "A new species of",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S15",
+   "text": "Get started Get started Contact sales",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S16",
+   "text": "Faster app launch",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S17",
+   "text": "Software development is at an inflection point. Artificial intelligence is fundamentally reshaping how products are built.",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S18",
+   "text": "Trusted by more than 50,000 companies",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S19",
+   "text": "Render UI before vehicle_state sync when minimum required state is present, instead of blocking on full refresh during iOS startup.",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S20",
+   "text": "AI increases what teams can create, but it also raises the bar for clarity and coordination. At Linear, we are building the tools for this new era of product development. A purpose-built system where teams and agents operate together in a shared, structured environment.",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S21",
+   "text": "Get started Get started or contact sales",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S22",
+   "text": "Linear created the issue via Slack on behalf of Karri · 2min ago",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S23",
+   "text": "Founded in 2019, Linear has become the tool of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products.",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S24",
+   "text": "** Requires AI credits View docs",
+   "url": "https://linear.app/pricing"
+  },
+  {
+   "id": "S25",
+   "text": "Triage Intelligence added the labels Performance and iOS · 2min ago",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S26",
+   "text": "Our team is distributed across North America and Europe, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship.",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S27",
+   "text": "Right now we show a spinner forever, which makes it look like the car disappeared...",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S28",
+   "text": "Meet the team",
+   "url": "https://linear.app/about"
+  },
+  {
+   "id": "S29",
+   "text": "@Linear can you take a stab at this?",
+   "url": "https://linear.app/"
+  },
+  {
+   "id": "S30",
+   "text": "We are designers and engineers. Problem solvers and storytellers. We are a diverse team of individuals, all makers at heart.",
+   "url": "https://linear.app/about"
+  }
+ ]
+}
