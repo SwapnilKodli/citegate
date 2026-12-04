@@ -3,8 +3,20 @@
 A code-side citation gate for grounded LLM generation from web evidence, and a
 measurement of how much it helps.
 
-Large Language Model mini project (23CS4701), Dayananda Sagar University, 2026-27.
-Swapnil Kashinath Kodliwadmath (ENG23CS0665). Guide: Dr. Tanvir Habib Sardar.
+LLM evaluation coursework by Swapnil Kashinath Kodliwadmath, Dayananda Sagar University (2026–27).
+
+## Results at a glance
+
+The checked-in aggregate results cover 600 outputs across 50 sites, three generators and four conditions.
+
+| Condition | Flagged outputs | Outputs with unsupported numbers |
+|---|---:|---:|
+| C0: closed-book | 94.7% | 63.3% |
+| C1: evidence | 2.0% | 2.7% |
+| C2: evidence + citations | 2.7% | 5.3% |
+| C3: evidence + citations + gate | 2.7% | 1.3% |
+
+Evidence provided the largest observed groundedness improvement. The gate reduced unsupported-number outputs compared with C2, but did not improve the overall flagged-output rate. These findings are specific to this experiment. See [aggregate results](results/summary.json) and [paper sources](paper/).
 
 ## The question
 
@@ -68,6 +80,10 @@ uv run --with matplotlib python experiments/build_figures.py
 
 Every model call is cached in `results/llm_cache/`, so a run that hits a rate
 limit can be restarted and only the missing calls are made.
+
+## Publication boundaries
+
+The private archive includes captured website evidence, caches, logs and academic materials. Before publishing, curate permitted fixtures, remove unnecessary personal identifiers and check redistribution and academic publication rights. Review the entire Git history, including other branches and tags.
 
 ## Honest limits
 
